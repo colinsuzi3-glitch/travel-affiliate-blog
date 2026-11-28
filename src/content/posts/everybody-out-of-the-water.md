@@ -33,3 +33,5 @@ A giant one, but still... a sea turtle.
 As we stood on the beach, staring intently to see what was in the water, I looked around and saw the look on the people's faces. They must have been thinking, "This crazy gringo is half out of his mind."
 
 Needless to say, I made quite an impression on all the other vacation goers.
+
+It's probably a good idea to do some research about where you are and what you'll see to not set yourself apart as another clueless foreigner in a strange place.

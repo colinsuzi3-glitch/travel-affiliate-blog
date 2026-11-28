@@ -35,6 +35,15 @@ const shelf = [
     "🧼",
   ],
   ["hair-care", "L'Oréal Paris Dream Lengths Heat Slayer", "🌡️"],
+  ["skin-and-sun", "Neutrogena All-in-One makeup removing wipes", "🧻"],
+  ["skin-and-sun", "e.l.f. Holy Hydration Jet Set hydration kit", "💧"],
+  ["skin-and-sun", "18-pack silicone travel bottles", "🫙"],
+  ["in-the-air", "Soundcore Q20i headphones", "🎧"],
+  ["clothes-that-pack-small", "Baleaf packable women's jacket", "🧥"],
+  ["bags-and-packing", "MATEIN 40 L expandable carry-on backpack", "🎒"],
+  ["bags-and-packing", "BJLFS weekender bag", "👝"],
+  ["bags-and-packing", "SwissGear softside carry-on spinner", "🧳"],
+  ["worth-saving-for", "Travelpro Platinum Elite carry-on spinner", "✈️"],
 ].map(([slug, name, icon]) => {
   const pick = picks[slug].find(p => p.name === name);
   const guide = guides.find(g => g.slug === slug);
@@ -57,7 +66,7 @@ const shelf = [
       Design preview only. Products and descriptions are still being checked.
       There are no buying links.
     </p>
-    <h1 class="font-display mt-6 text-4xl font-medium">The starter shelf</h1>
+    <h1 class="font-display mt-6 text-4xl font-medium">The travel shelf</h1>
     <p class="text-muted-foreground mt-2">
       A few small things for bags, skin, the flight, your tech and your hair.
     </p>
@@ -81,6 +90,13 @@ const shelf = [
           title: "Hair care",
           has: (name: string) =>
             /OUAI|Wet Brush|Kitsch|YANIBEST|Dream Lengths/.test(name),
+        },
+        {
+          title: "More bags, skin care and extras",
+          has: (name: string) =>
+            /Neutrogena|e\.l\.f|silicone travel|Soundcore|Baleaf|MATEIN|BJLFS|SwissGear|Travelpro/.test(
+              name
+            ),
         },
       ].map(group => (
         <section>

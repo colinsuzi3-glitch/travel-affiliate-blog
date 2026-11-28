@@ -25,6 +25,16 @@ const shelf = [
   ["power-and-plugs", "INIU 10,000 mAh 45 W power bank", "🔋"],
   ["power-and-plugs", "Conair 1600 W folding-handle travel dryer", "💨"],
   ["power-and-plugs", "Lovani mini travel flat iron, dual voltage", "💇"],
+  ["hair-care", "OUAI travel-size leave-in conditioner spray", "🧴"],
+  ["hair-care", "Wet Brush Original detangler", "🪮"],
+  ["hair-care", "Kitsch satin scrunchies", "🎀"],
+  ["hair-care", "YANIBEST double-layer satin sleep bonnet", "🌙"],
+  [
+    "hair-care",
+    "Kitsch rice water shampoo bar and coconut oil conditioner bar",
+    "🧼",
+  ],
+  ["hair-care", "L'Oréal Paris Dream Lengths Heat Slayer", "🌡️"],
 ].map(([slug, name, icon]) => {
   const pick = picks[slug].find(p => p.name === name);
   const guide = guides.find(g => g.slug === slug);
@@ -49,7 +59,7 @@ const shelf = [
     </p>
     <h1 class="font-display mt-6 text-4xl font-medium">The starter shelf</h1>
     <p class="text-muted-foreground mt-2">
-      A few small things for bags, skin, the flight and your tech.
+      A few small things for bags, skin, the flight, your tech and your hair.
     </p>
     {
       [
@@ -66,6 +76,11 @@ const shelf = [
         {
           title: "Power and tech",
           has: (name: string) => /Anker|Arae|INIU|Conair|Lovani/.test(name),
+        },
+        {
+          title: "Hair care",
+          has: (name: string) =>
+            /OUAI|Wet Brush|Kitsch|YANIBEST|Dream Lengths/.test(name),
         },
       ].map(group => (
         <section>

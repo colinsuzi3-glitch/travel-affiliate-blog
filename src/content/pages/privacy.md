@@ -3,7 +3,7 @@ title: "Privacy"
 description: "What information Traveling Well handles when you visit or email, and the choices you have."
 ---
 
-_Effective date: added on the day this page is published._
+_Effective date: November 28, 2026_
 
 Traveling Well (shoptravelingwell.com) is based in Edmonton, Alberta, Canada. This page explains what information is handled when you visit or contact me.
 
@@ -14,6 +14,10 @@ I receive your email address, your name if you include it, and whatever you send
 Cloudflare forwards mail sent to hello@shoptravelingwell.com to my Gmail inbox, which is provided by Google.
 
 I delete messages within 12 months after the last one in the conversation, unless I need to keep them longer for a legal reason or an unresolved request.
+
+## If you share a story
+
+I'll post your story or photos only if you say yes. Before posting, I'll show you what will appear and ask what name to use, if any. A posted story may stay on the site longer than I keep emails. You can ask me to remove it by emailing [**hello@shoptravelingwell.com**](mailto:hello@shoptravelingwell.com). I can't remove copies that others have already saved or shared.
 
 ## When you visit the site
 

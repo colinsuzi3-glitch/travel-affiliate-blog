@@ -1,4 +1,4 @@
-# Affiliate go-live checklist (Travel Well)
+# Affiliate go-live checklist (Voando)
 
 The site ships with **no affiliate links, no product promotion and no affiliate wording**.
 `src/custom/siteFlags.ts` has `AFFILIATE_ACTIVE = false`.

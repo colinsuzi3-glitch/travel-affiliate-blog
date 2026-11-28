@@ -3,7 +3,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 export default defineAstroPaperConfig({
   site: {
     url: "https://shoptravelingwell.com/",
-    title: "Traveling Well",
+    title: "Voando",
     description: "Stories from the road and practical travel notes for those who love to explore, notice beauty and meet people along the way.",
     author: "Colin Paixao",
     profile: "https://shoptravelingwell.com/",

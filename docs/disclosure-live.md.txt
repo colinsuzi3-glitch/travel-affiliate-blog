@@ -1,9 +1,9 @@
 ---
 title: "Affiliate disclosure"
-description: "How Travel Well earns money from affiliate links, and how that does and does not affect what we recommend."
+description: "How Voando earns money from affiliate links, and how that does and does not affect what we recommend."
 ---
 
-Travel Well is supported by affiliate links. If you click a link to a retailer or brand and make a purchase, we may earn a commission. It costs you nothing extra.
+Voando is supported by affiliate links. If you click a link to a retailer or brand and make a purchase, we may earn a commission. It costs you nothing extra.
 
 ## What this means
 

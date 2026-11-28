@@ -1,11 +1,11 @@
 ---
 title: "Privacy"
-description: "What information Traveling Well handles when you visit or email, and the choices you have."
+description: "What information Voando handles when you visit or email, and the choices you have."
 ---
 
 _Effective date: November 28, 2026_
 
-Traveling Well (shoptravelingwell.com) is based in Edmonton, Alberta, Canada. This page explains what information is handled when you visit or contact me.
+Voando (shoptravelingwell.com) is based in Edmonton, Alberta, Canada. This page explains what information is handled when you visit or contact me.
 
 ## When you email me
 
@@ -42,7 +42,7 @@ Information outside Canada is subject to the laws of the country where it is han
 
 ## Your questions and choices
 
-The Privacy Officer, Traveling Well, handles privacy questions, including questions about these service providers and how I use them. Email [**hello@shoptravelingwell.com**](mailto:hello@shoptravelingwell.com) to ask about my practices, request access to or correction of your information, ask me to delete it or make a complaint. Some information may need to be kept where the law requires it.
+The Privacy Officer, Voando, handles privacy questions, including questions about these service providers and how I use them. Email [**hello@shoptravelingwell.com**](mailto:hello@shoptravelingwell.com) to ask about my practices, request access to or correction of your information, ask me to delete it or make a complaint. Some information may need to be kept where the law requires it.
 
 If my answer doesn't resolve your concern, you can contact the [Office of the Information and Privacy Commissioner of Alberta](https://oipc.ab.ca/). Depending on where you live, another privacy regulator may also be able to help.
 

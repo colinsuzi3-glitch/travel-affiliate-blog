@@ -3,7 +3,7 @@ title: "Privacy"
 description: "What information Traveling Well handles when you visit or email, and the choices you have."
 ---
 
-*Effective date: added on the day this page is published.*
+_Effective date: added on the day this page is published._
 
 Traveling Well (shoptravelingwell.com) is based in Edmonton, Alberta, Canada. This page explains what information is handled when you visit or contact me.
 

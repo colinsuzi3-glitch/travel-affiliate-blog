@@ -315,7 +315,7 @@ export const picks: Record<string, Pick[]> = {
         "upgrade",
         "A packable light jacket",
         "Baleaf packable women's jacket",
-        "A light jacket that folds small for cold cabins and cool evenings.",
+        "A light women's jacket to pack as an extra layer.",
         "Check the size chart. Fit varies a lot between brands."
       ),
       story:
@@ -342,7 +342,7 @@ export const picks: Record<string, Pick[]> = {
         "Check the size chart and fabric label before you buy."
       ),
       story:
-        "Don't forget the lounge clothes. You'll thank me for the reminder when you're wearing it.",
+        "Don't forget the lounge clothes. You'll thank me for the reminder when you're wearing them.",
       storyLabel: "Packing tip",
     },
     {

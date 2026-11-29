@@ -1,11 +1,12 @@
-// Product picks for each guide. They stay hidden while AFFILIATE_ACTIVE is
-// false in siteFlags.ts, and the build fails if you go live with gaps.
+// Product picks for each guide. Cards show with no buying links while
+// AFFILIATE_ACTIVE is false in siteFlags.ts. Turning it on adds the links and
+// disclosure, and the build fails if a pick has no ASIN.
 //
 // Rules this file is built around (check Associate Central before go-live):
 // - No prices and no star ratings or review counts. Amazon only allows these
 //   from its own product data, so we describe each pick in our own words.
-// - Every pick needs a real ASIN from Associate Central and a tagged link.
-// - Say plainly whether we have tried the item.
+// - Every linked pick needs a real ASIN from Associate Central.
+// - Only a personal note may say we have used something.
 import { AFFILIATE_ACTIVE } from "./siteFlags";
 
 export type PickTier = "small" | "upgrade" | "saving";
@@ -25,8 +26,6 @@ export type Pick = {
 // Your Amazon Associates store ID for amazon.ca, e.g. "travelwell-20".
 export const AMAZON_TAG = "REPLACE-WITH-YOUR-STORE-ID";
 
-const CHECKED = " Researched Nov 24, 2026; not yet tried by us.";
-
 function pick(
   tier: PickTier,
   item: string,
@@ -34,28 +33,27 @@ function pick(
   why: string,
   watchFor?: string
 ): Pick {
-  return { tier, item, name, why: why + CHECKED, watchFor };
+  return { tier, item, name, why, watchFor };
 }
 
 export const picks: Record<string, Pick[]> = {
   "in-the-air": [
-    // Colin has used it (told us Nov 29, 2026), so no "not yet tried" suffix.
     {
       tier: "upgrade",
       item: "A travel pillow with head support",
       name: "SARISUN travel pillow",
       why: "I've used this one, and for me it was a game changer.",
       watchFor:
-        "The listing for this version shows a built-in eye mask and a strap that attaches to a seat headrest. SARISUN sells other versions, so check which one you're getting.",
+        "The listing for this version shows a built-in eye mask and a strap that attaches to a seat headrest. Versions can differ, so check which one you're getting.",
       story:
-        "You can avoid the dreaded head bob with this mask/pillow setup. I slept well and did not have a stiff neck, which happens so often trying to keep your head balanced in the headrest.",
+        "For me, this mask and pillow setup stopped the dreaded head bob. I slept well and did not have the stiff neck that so often comes from trying to keep your head balanced in the headrest.",
     },
     {
       ...pick(
         "small",
         "An eye mask",
         "LitBear 3D contoured eye mask",
-        "The contoured cups sit off your eyelids, so you can open your eyes under it."
+        "A 3D contoured eye mask."
       ),
       story:
         "There are moments you unconsciously blink or open your eyes while wearing a sleep mask. Having one that is contoured makes room for you to open your eyes without rubbing the back side of the mask.",
@@ -64,14 +62,14 @@ export const picks: Record<string, Pick[]> = {
       "small",
       "Earplugs",
       "Alpine FlyFit earplugs",
-      "Made to ease the pressure feeling on take-off and landing, and reusable many times."
+      "Earplugs to pack for your flight."
     ),
     {
       ...pick(
         "small",
         "Hand wipes",
         "Sani-Hands individually wrapped hand wipes",
-        "Single-use packets that slip into a pocket and skip the liquids rule.",
+        "Individually wrapped wipes that slip into a pocket.",
         "Check the label for alcohol content and your skin type."
       ),
       story:
@@ -82,7 +80,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Compression socks",
         "360 Relief compression socks, 15 to 20 mmHg",
-        "A moderate level that suits most people on a long flight.",
+        "A pair listed at 15 to 20 mmHg.",
         "Check with a doctor first if you have circulation or vein problems."
       ),
       story:
@@ -93,7 +91,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "A light travel blanket",
         "EverSnug travel blanket",
-        "A packable blanket for cold cabins that doubles as a wrap on arrival."
+        "A travel blanket for cold cabins."
       ),
       story:
         "My partner swears by this little luxury. Everyone feels more comfy under their own blanket. This one has its own case and fits neatly around your carry-on handles while you're walking through the airport.",
@@ -103,9 +101,9 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Noise-cancelling headphones",
         "Soundcore Q20i headphones",
-        "A budget over-ear pair that independent testers treat as the sensible value pick."
+        ""
       ),
-      why: "", // tester claim removed: not confirmed
+
       story: "Just good value.",
     },
     {
@@ -113,9 +111,9 @@ export const picks: Record<string, Pick[]> = {
         "upgrade",
         "A supportive neck pillow",
         "Cabeau Evolution S3 neck pillow",
-        "Named best travel pillow in several independent tests for a snug, supportive fit."
+        ""
       ),
-      why: "", // tester claim removed: not confirmed
+
       story:
         "I have this pillow and it has been a long-time favorite of mine. I will say, the new-style wrapping neck pillows are also really good, especially when you are in the window seat and can rest your head against the wall of the plane.",
     },
@@ -126,7 +124,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Plug adapters for your destinations",
         "VYLEE universal travel adapter, 5 in 1",
-        "One adapter with the plug shapes for most countries, plus USB ports.",
+        "A universal travel plug adapter.",
         "It changes the plug shape only, not the voltage."
       ),
       story:
@@ -137,7 +135,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Spare charging cables",
         "Anker USB-C to USB-C cable, 100 W",
-        "A USB-C cable that handles phone and laptop charging."
+        "A USB-C to USB-C cable listed at 100 W."
       ),
       story:
         "My Anker cables have held up the longest of all my cables. Check the ports on your devices and plane seat, and pack adapters to match. Don't count on the seat screen supporting Bluetooth headphones.",
@@ -147,7 +145,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "A small cable pouch",
         "Arae double-layer electronics organizer",
-        "Keeps cables, adapters and chargers in one place in your bag."
+        "An organizer for cables, adapters and chargers."
       ),
       story:
         "I have the original version of this organizer and it is a must-have. I don't know how many times someone beside me needed a cord that I had on hand and I knew where to find it.",
@@ -156,22 +154,22 @@ export const picks: Record<string, Pick[]> = {
       "small",
       "A multi-port charger",
       "Anker Nano 70 W 3-port USB-C charger",
-      "One small block that charges a phone, tablet and laptop together.",
-      "Pair it with a plug adapter. It does not change the plug shape."
+      "A charger listed at 70 W with 3 USB-C ports.",
+      "If your destination uses a different plug, you will also need a plug adapter."
     ),
     {
       ...pick(
         "small",
         "A power bank that stays under the carry-on limit",
         "INIU 10,000 mAh 45 W power bank",
-        "At 10,000 mAh it is well under the 100 Wh carry-on limit and fast-charges a phone.",
-        "Power banks go in carry-on only. Your airline may be stricter than CATSA."
+        "A 10,000 mAh power bank. Check that the label shows a rating of 100 Wh or less.",
+        "Pack power banks in your carry-on. Your airline may limit how many you carry and when you use them."
       ),
     },
     {
       ...pick(
         "small",
-        "A quality dual-voltage hair dryer",
+        "A folding travel hair dryer",
         "Conair 1600 W folding-handle travel dryer",
         "A compact folding dryer.",
         "Check the voltage on your exact model's label, and check that the dryer matches the local voltage."
@@ -225,7 +223,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "A skin-care set in travel sizes",
         "e.l.f. Holy Hydration Jet Set hydration kit",
-        "A mini hydration set made for carry-on bags."
+        "A mini hydration set. Check that each container is 100 ml or less."
       ),
       story:
         "Super convenient, and all the products are neatly arranged in their own packet for travel and fit inside the 1 L clear plastic tote that makes getting through airport security simple.",
@@ -290,7 +288,8 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Shampoo and conditioner bars",
         "Kitsch rice water shampoo bar and coconut oil conditioner bar",
-        "Solid shampoo and conditioner bars for your carry-on."
+        "Solid shampoo and conditioner bars for your carry-on.",
+        "Screening officers make the final call at the checkpoint."
       ),
       story:
         "If you need a shampoo and conditioner in your carry-on, these bars can be packed and do not count towards your 1 L liquids requirement.",
@@ -331,7 +330,7 @@ export const picks: Record<string, Pick[]> = {
         "Check the size chart and fabric label before you buy."
       ),
       story: "I love traveling in a comfy jogger set for the long trips.",
-      storyLabel: "My partner's take",
+      storyLabel: "A traveler's take",
     },
     {
       ...pick(
@@ -424,7 +423,7 @@ export const picks: Record<string, Pick[]> = {
   "worth-saving-for": [
     {
       tier: "saving",
-      item: "An exceptional carry-on suitcase",
+      item: "A carry-on suitcase",
       name: "Travelpro Platinum Elite carry-on spinner",
       why: "A carry-on spinner suitcase. Check the current warranty terms before you buy.",
       watchFor:
@@ -447,7 +446,7 @@ export const picks: Record<string, Pick[]> = {
 
 export function getPicks(slug: string): Pick[] {
   const list = picks[slug] ?? [];
-  if (!AFFILIATE_ACTIVE) return [];
+  if (!AFFILIATE_ACTIVE) return list;
   if (AMAZON_TAG.startsWith("REPLACE")) {
     throw new Error(
       "picks.ts: set AMAZON_TAG before turning affiliate mode on."

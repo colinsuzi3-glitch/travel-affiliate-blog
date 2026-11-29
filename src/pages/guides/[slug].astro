@@ -5,7 +5,8 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import { guides, tierLabels } from "@/custom/guides";
 import type { Guide } from "@/custom/guides";
-import { picks } from "@/custom/picks";
+import { getPicks, amazonUrl } from "@/custom/picks";
+import { AFFILIATE_ACTIVE } from "@/custom/siteFlags";
 import config from "@/config";
 
 export function getStaticPaths() {
@@ -20,13 +21,7 @@ const locale = Astro.currentLocale ?? config.site.lang;
 const others = guides.filter(g => g.slug !== guide.slug).slice(0, 3);
 const tierKeys = ["small", "upgrade", "saving"] as const;
 const visibleTiers = tierKeys.filter(key => guide.tiers[key].length > 0);
-// DESIGN PREVIEW ONLY. Do not merge: shows unchecked picks with no links.
-const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
-  ...pick,
-  why: pick.name.startsWith("360 Relief")
-    ? "A 15 to 20 mmHg pair listed for travel."
-    : pick.why.split(" Researched ")[0],
-}));
+const guidePicks = getPicks(guide.slug);
 ---
 
 <Layout
@@ -39,7 +34,7 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
       href={getRelativeLocaleUrl(locale, "guides")}
       class="text-accent mt-6 inline-block text-sm no-underline hover:underline"
     >
-      All guides
+      The Buying Guide
     </a>
 
     <div
@@ -104,16 +99,16 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
           <section class="mt-8">
             <h2 class="font-display text-3xl font-medium">Our picks</h2>
 
-            <p class="bg-gold text-gold-foreground mt-2 rounded-2xl px-4 py-3 text-sm">
-              Design preview only. Products and descriptions are still being
-              checked. There are no buying links.
-            </p>
+            {AFFILIATE_ACTIVE && (
+              <p class="text-muted-foreground mt-2 max-w-2xl text-sm leading-relaxed">
+                As an Amazon Associate I earn from qualifying purchases. Links
+                below are affiliate links. Prices change, so check the current
+                price on the retailer's page.
+              </p>
+            )}
             <div class="mt-4 columns-1 gap-4 sm:columns-2 lg:columns-3">
               {guidePicks.map(pick => (
                 <div class="border-border guide-card mb-4 break-inside-avoid rounded-2xl border p-5">
-                  <div class="guide-wash mb-4 flex aspect-4/3 items-center justify-center rounded-xl text-xs">
-                    Product photo goes here
-                  </div>
                   {pick.imageUrl && (
                     <img
                       src={pick.imageUrl}
@@ -122,9 +117,7 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
                       class="mb-4 aspect-2/3 w-full rounded-xl object-contain"
                     />
                   )}
-                  <p class="guide-text text-xs font-semibold">
-                    {tierLabels[pick.tier].name} · {pick.item}
-                  </p>
+                  <p class="guide-text text-xs font-semibold">{pick.item}</p>
                   <h3 class="font-display mt-1 text-xl font-medium">
                     {pick.name}
                   </h3>
@@ -141,6 +134,16 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
                     <p class="text-muted-foreground mt-2 text-sm leading-relaxed">
                       Worth knowing: {pick.watchFor}
                     </p>
+                  )}
+                  {AFFILIATE_ACTIVE && (
+                    <a
+                      href={amazonUrl(pick.asin as string)}
+                      rel="sponsored nofollow noopener"
+                      target="_blank"
+                      class="guide-wash guide-text mt-4 inline-block rounded-full px-4 py-2 text-sm font-semibold no-underline"
+                    >
+                      See it on Amazon.ca
+                    </a>
                   )}
                 </div>
               ))}
@@ -159,7 +162,6 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
                   <tr>
                     <th class="px-4 py-3 font-medium">For</th>
                     <th class="px-4 py-3 font-medium">Our pick</th>
-                    <th class="px-4 py-3 font-medium">Budget</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -167,9 +169,6 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
                     <tr class="border-border border-t">
                       <td class="px-4 py-3">{pick.item}</td>
                       <td class="px-4 py-3 font-medium">{pick.name}</td>
-                      <td class="text-muted-foreground px-4 py-3">
-                        {tierLabels[pick.tier].range}
-                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -265,8 +264,13 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
           <section class="bg-muted mt-10 max-w-3xl rounded-2xl p-6">
             <h2 class="font-display text-xl font-medium">How we choose</h2>
             <p class="mt-2 text-sm leading-relaxed">
-              Preview wording: these are ideas on our list. We are still
-              checking them.
+              Some notes here share our own travel experience or a partner's,
+              and the words say so. A packing tip or suggestion is general
+              advice. It does not mean we have used that exact product, so if a
+              card does not say we have, don't assume it. We have not lab-tested
+              anything. Product details can change, so check them with the
+              seller before you buy. We do not show prices on product cards.
+              {!AFFILIATE_ACTIVE && " There are no buying links right now."}
             </p>
           </section>
         )

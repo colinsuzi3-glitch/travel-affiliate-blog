@@ -359,44 +359,66 @@ export const picks: Record<string, Pick[]> = {
     },
   ],
   "bags-and-packing": [
-    pick(
-      "small",
-      "Packing cubes",
-      "BAGAIL packing cubes set",
-      "A budget cube set that keeps a carry-on organized."
-    ),
-    pick(
-      "small",
-      "A clear liquids bag",
-      "BAGSMART clear toiletry bags, 2-pack",
-      "Clear quart-size bags for the airport liquids check."
-    ),
+    {
+      ...pick(
+        "small",
+        "Packing cubes",
+        "BAGAIL packing cubes set",
+        "A budget cube set that keeps a carry-on organized."
+      ),
+      story:
+        "Yes, they keep the carry-on organized. When you're sitting in the waiting area and you just remembered you want to grab something for the flight, it keeps unpacking your carry-on organized and much quicker.",
+      storyLabel: "Packing tip",
+    },
+    {
+      ...pick(
+        "small",
+        "A clear liquids bag",
+        "BAGSMART clear toiletry bags, 2-pack",
+        "Clear quart-size bags for the airport liquids check."
+      ),
+      story: "This is a requirement now for a lot of airports.",
+      storyLabel: "Packing tip",
+    },
     pick(
       "small",
       "A toiletry bag",
       "BAGSMART hanging toiletry bag",
       "Hangs on a hook where hotel counters are small."
     ),
-    pick(
-      "small",
-      "A carry-on backpack",
-      "MATEIN 40 L expandable carry-on backpack",
-      "A 40 L bag with room to expand, at a friendly price.",
-      "Check your airline's size limits before you buy. They differ."
-    ),
-    pick(
-      "small",
-      "A weekender bag",
-      "BJLFS weekender bag",
-      "A roomy duffel-style bag for two or three days away."
-    ),
-    pick(
-      "upgrade",
-      "A well-made carry-on suitcase",
-      "SwissGear softside carry-on spinner",
-      "A widely bought softside carry-on at a mid price.",
-      "Check your airline's size limits before you buy. They differ."
-    ),
+    {
+      ...pick(
+        "small",
+        "A carry-on backpack",
+        "MATEIN 40 L expandable carry-on backpack",
+        "A 40 L bag with room to expand, at a friendly price.",
+        "Check your airline's size limits before you buy. They differ."
+      ),
+      story:
+        "Yes, backpacks have made a comeback versus the spinner bags. The backpack is useful on day trips, visiting nature parks or places that will keep you out of the hotel room all day.",
+      storyLabel: "Packing tip",
+    },
+    {
+      ...pick(
+        "small",
+        "A weekender bag",
+        "BJLFS weekender bag",
+        "A roomy duffel-style bag for two or three days away."
+      ),
+      story:
+        "Some flights charge you for any checked bag, so traveling with a weekend bag means you take it with you as a carry-on and avoid the checked bag fees.",
+      storyLabel: "Packing tip",
+    },
+    {
+      tier: "upgrade",
+      item: "A laptop backpack",
+      name: "SWISSGEAR 1900 ScanSmart laptop backpack, 19-inch, black",
+      why: "A black laptop backpack with a tablet pocket, listed as fitting a 17-inch laptop.",
+      watchFor:
+        "Check your laptop's size and your airline's bag limits. Security staff may still ask you to take your laptop out.",
+      story:
+        "For the guys, I use this personally. I don't know how many times I carried my bag on my back and pulled her carry-on behind me.",
+    },
   ],
   "worth-saving-for": [
     pick(

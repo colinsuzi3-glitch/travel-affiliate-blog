@@ -429,6 +429,16 @@ export const picks: Record<string, Pick[]> = {
       "Named best overall carry-on in several 2026 roundups, with a long warranty.",
       "Check the exact size against your airline's limits and the current price."
     ),
+    {
+      tier: "saving",
+      item: "Wired in-ear monitors",
+      name: "Letshuoer S12 Ultra wired in-ear monitors",
+      why: "Wired earphones listed with a 14.8 mm planar driver and a detachable 2-pin cable.",
+      watchFor:
+        "These are wired. They come with two sizes of headphone jack and a USB-C adapter. But the sound quality is unbelievable.",
+      story:
+        "For the audiophile who wants to block out all the outside noise, these are unbeatable. I love my music, and these let me hear the music in a completely different way and block out all sound around me.",
+    },
   ],
 };
 

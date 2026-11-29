@@ -189,36 +189,55 @@ export const picks: Record<string, Pick[]> = {
     },
   ],
   "skin-and-sun": [
-    pick(
-      "small",
-      "Travel-size moisturizer and sunscreen",
-      "CeraVe Ultra-Light moisturizer SPF 30, travel size",
-      "A light moisturizer with sun protection in a size that clears the liquids rule."
-    ),
-    pick(
-      "small",
-      "Lip balm with sun protection",
-      "NIVEA Sun lip balm SPF 30",
-      "A small, cheap balm that is easy to reapply."
-    ),
-    pick(
-      "small",
-      "Cleansing wipes",
-      "Neutrogena All-in-One makeup removing wipes",
-      "Fragrance-free wipes for a long flight or a late arrival."
-    ),
-    pick(
-      "small",
-      "A skin-care set in travel sizes",
-      "e.l.f. Holy Hydration Jet Set hydration kit",
-      "A mini hydration set made for carry-on bags."
-    ),
-    pick(
-      "small",
-      "A refillable set of 100 ml bottles",
-      "18-pack silicone travel bottles",
-      "Leak-resistant 100 ml bottles to decant your own favorites."
-    ),
+    {
+      ...pick(
+        "small",
+        "Travel-size moisturizer and sunscreen",
+        "CeraVe Ultra-Light moisturizer SPF 30, travel size",
+        "A light moisturizer with sun protection in a size that clears the liquids rule."
+      ),
+      story:
+        "I have used different variations of this product. A great facial reset after hours in closed, air-conditioned rooms and airplanes.",
+    },
+    {
+      ...pick(
+        "small",
+        "Lip balm with sun protection",
+        "NIVEA Sun lip balm SPF 30",
+        "A small, cheap balm that is easy to reapply."
+      ),
+      story:
+        "Who doesn't have dry lips after being in the sun or battered by A/C?",
+    },
+    {
+      ...pick(
+        "small",
+        "Cleansing wipes",
+        "Neutrogena All-in-One makeup removing wipes",
+        "Fragrance-free wipes for a long flight or a late arrival."
+      ),
+      story: "These have been gentle on my skin and easy to have on hand.",
+    },
+    {
+      ...pick(
+        "small",
+        "A skin-care set in travel sizes",
+        "e.l.f. Holy Hydration Jet Set hydration kit",
+        "A mini hydration set made for carry-on bags."
+      ),
+      story:
+        "Super convenient, and all the products are neatly arranged in their own packet for travel and fit inside the 1 L clear plastic tote that makes getting through airport security simple.",
+    },
+    {
+      ...pick(
+        "small",
+        "A refillable set of 100 ml bottles",
+        "18-pack silicone travel bottles",
+        "Leak-resistant 100 ml bottles to decant your own favorites."
+      ),
+      story:
+        "If you have your go-to products that you want to bring along, these bottles will keep you organized and within your carry-on limits.",
+    },
   ],
   "hair-care": [
     pick(

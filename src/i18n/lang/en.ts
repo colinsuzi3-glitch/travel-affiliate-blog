@@ -7,7 +7,7 @@ export default {
     tags: "Topics",
     about: "About",
     archives: "Archives",
-    guides: "Guides",
+    guides: "The Buying Guide",
     search: "Search",
   },
   post: {

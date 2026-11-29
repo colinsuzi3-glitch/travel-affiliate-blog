@@ -127,7 +127,8 @@ const shelf = [
                   )}
                   {item.story && (
                     <p class="mt-2 text-sm leading-relaxed">
-                      <strong>My take:</strong> {item.story}
+                      <strong>{item.storyLabel ?? "My take"}:</strong>{" "}
+                      {item.story}
                     </p>
                   )}
                   {item.watchFor && (

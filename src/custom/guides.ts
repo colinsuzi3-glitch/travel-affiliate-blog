@@ -199,7 +199,7 @@ export const guides: Guide[] = [
       {
         heading: "Make it travel well",
         points: [
-          "Shampoo and conditioner bars skip the liquid rule and last longer.",
+          "Shampoo and conditioner bars skip the liquid rule.",
           "Aerosols are liquids for the security rule. Go for pump or solid versions.",
           "Any heat tool must suit the voltage where you are going. See the Power and plugs guide.",
         ],

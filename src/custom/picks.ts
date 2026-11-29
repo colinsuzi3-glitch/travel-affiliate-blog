@@ -17,6 +17,7 @@ export type Pick = {
   why: string; // our own words
   watchFor?: string; // an honest caution, shown with the pick
   story?: string; // Colin's own words
+  storyLabel?: string; // defaults to "My take"
   asin?: string; // fill in when approved
   imageUrl?: string; // load from Amazon's own feed at go-live; never a saved copy
 };
@@ -246,59 +247,66 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Travel-size leave-in conditioner",
         "OUAI travel-size leave-in conditioner spray",
-        "A light leave-in spray in a size that clears the liquids rule."
+        "A leave-in conditioner spray. Check that the container is 100 ml or less."
       ),
       story:
-        "This conditioner has worked well on my long, curly hair. It is difficult to find products that don't dry out my curls, but this has served me well.",
+        "This conditioner has worked well on my partner's long, curly hair. It is difficult to find products that don't dry out those curls, but this one has served well.",
+      storyLabel: "My partner's experience",
     },
     {
       ...pick(
         "small",
         "A detangling brush",
         "Wet Brush Original detangler",
-        "Flexible bristles that work through wet hair without pulling."
+        "A detangling brush."
       ),
-      story: "It's gentle when just getting out of bed.",
+      story: "My partner finds it gentle when just getting out of bed.",
+      storyLabel: "My partner's experience",
     },
     {
       ...pick(
         "small",
         "A satin scrunchie or cap",
         "Kitsch satin scrunchies",
-        "Gentler on hair than plain elastics, and they pack flat."
+        "Satin scrunchies to pack for your trip."
       ),
       story:
-        "Easy to carry, easy to use without damaging my curly and really fine hair.",
+        "My partner finds these easy to carry and easy to use without damaging curly, really fine hair.",
+      storyLabel: "My partner's experience",
     },
     {
       ...pick(
         "small",
         "A satin scrunchie or cap",
         "YANIBEST double-layer satin sleep bonnet",
-        "A satin bonnet that keeps curls and coils protected overnight in a hotel bed."
+        "A satin sleep bonnet to pack for overnight hair care."
       ),
-      story: "Again, gentle on my curls and easy to travel with.",
+      story:
+        "Again, my partner finds it gentle on curls and easy to travel with.",
+      storyLabel: "My partner's experience",
     },
     {
       ...pick(
         "small",
         "Shampoo and conditioner bars",
         "Kitsch rice water shampoo bar and coconut oil conditioner bar",
-        "Solid bars skip the liquids rule and last longer than bottles."
+        "Solid shampoo and conditioner bars for your carry-on."
       ),
       story:
         "If you need a shampoo and conditioner in your carry-on, these bars can be packed and do not count towards your 1 L liquids requirement.",
+      storyLabel: "Packing tip",
     },
     {
       ...pick(
         "small",
         "A heat protectant",
         "L'Oréal Paris Dream Lengths Heat Slayer",
-        "A mist-style heat protectant that is easy to find on the road.",
-        "Choose a pump version. Aerosols count as liquids and must be 100 ml or less."
+        "A heat protectant for your travel hair routine.",
+        "Pump sprays and aerosols both count as liquids. In your carry-on, pack containers of 100 ml or less in your 1 L bag."
       ),
       story:
-        "If you are using a hair dryer or straightener, this protectant is a must in hot climates, especially when your destination is not fully humid tropical.",
+        "If you're using a hair dryer or straightener on your trip, consider packing a heat protectant.",
+      storyLabel: "Packing tip",
     },
   ],
   "clothes-that-pack-small": [

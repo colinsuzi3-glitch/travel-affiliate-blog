@@ -133,7 +133,8 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
                   )}
                   {pick.story && (
                     <p class="mt-2 text-sm leading-relaxed">
-                      <strong>My take:</strong> {pick.story}
+                      <strong>{pick.storyLabel ?? "My take"}:</strong>{" "}
+                      {pick.story}
                     </p>
                   )}
                   {pick.watchFor && (

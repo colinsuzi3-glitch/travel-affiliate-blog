@@ -310,13 +310,53 @@ export const picks: Record<string, Pick[]> = {
     },
   ],
   "clothes-that-pack-small": [
-    pick(
-      "upgrade",
-      "A packable light jacket",
-      "Baleaf packable women's jacket",
-      "A light jacket that folds small for cold cabins and cool evenings.",
-      "Check the size chart. Fit varies a lot between brands."
-    ),
+    {
+      ...pick(
+        "upgrade",
+        "A packable light jacket",
+        "Baleaf packable women's jacket",
+        "A light jacket that folds small for cold cabins and cool evenings.",
+        "Check the size chart. Fit varies a lot between brands."
+      ),
+      story:
+        "It's a good idea to pack a light jacket that folds up small. It can get chilly in airplanes or when you have a late-night layover somewhere.",
+      storyLabel: "Packing tip",
+    },
+    {
+      ...pick(
+        "small",
+        "A two-piece jogger set",
+        "PINSPARK women's two-piece half-zip jogger set",
+        "A two-piece set with a long-sleeve half-zip top and joggers.",
+        "Check the size chart and fabric label before you buy."
+      ),
+      story: "I love traveling in a comfy jogger set for the long trips.",
+      storyLabel: "My partner's take",
+    },
+    {
+      ...pick(
+        "small",
+        "A two-piece lounge set",
+        "PRETTYGARDEN women's two-piece lounge set",
+        "A two-piece lounge set with a crewneck pullover top.",
+        "Check the size chart and fabric label before you buy."
+      ),
+      story:
+        "Don't forget the lounge clothes. You'll thank me for the reminder when you're wearing it.",
+      storyLabel: "Packing tip",
+    },
+    {
+      ...pick(
+        "small",
+        "A pullover hoodie",
+        "Velinsak men's plaid pullover hoodie",
+        "A men's long-sleeve plaid pullover hoodie with a drawstring hood and a pocket.",
+        "Check the size chart and fabric label before you buy."
+      ),
+      story:
+        "I'm constantly giving my man things to hold for me, items to carry. He also uses the hoodie to keep warm hanging out in the airport at night or if he feels cold on the plane.",
+      storyLabel: "My partner's take",
+    },
   ],
   "bags-and-packing": [
     pick(

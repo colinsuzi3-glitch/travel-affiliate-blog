@@ -199,7 +199,7 @@ export const guides: Guide[] = [
       {
         heading: "Make it travel well",
         points: [
-          "Shampoo and conditioner bars skip the liquid rule and last longer.",
+          "Shampoo and conditioner bars skip the liquid rule.",
           "Aerosols are liquids for the security rule. Go for pump or solid versions.",
           "Any heat tool must suit the voltage where you are going. See the Power and plugs guide.",
         ],
@@ -295,7 +295,7 @@ export const guides: Guide[] = [
           "A contoured eye mask that does not press on your eyelids.",
           "Compression socks for long flights.",
           "A light blanket or wrap, because cabins are cold.",
-          "Hand wipes and a small bottle of sanitiser within the 100 ml rule.",
+          "Hand wipes and a small bottle of sanitizer within the 100 ml rule.",
         ],
       },
     ],

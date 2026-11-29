@@ -74,7 +74,7 @@ export const picks: Record<string, Pick[]> = {
         "Check the label for alcohol content and your skin type."
       ),
       story:
-        "Nowadays, a little house cleaning when you take your seat is the best prevention of the dreaded travel cold there is.",
+        "Nowadays, a little house cleaning when you take your seat is a smart habit.",
     },
     {
       ...pick(
@@ -85,7 +85,7 @@ export const picks: Record<string, Pick[]> = {
         "Check with a doctor first if you have circulation or vein problems."
       ),
       story:
-        "Avoid or help mitigate swelling and muscle soreness that happens from flying with lower cabin pressures.",
+        "Compression socks can help reduce foot and leg swelling on a long flight.",
     },
     {
       ...pick(
@@ -104,6 +104,7 @@ export const picks: Record<string, Pick[]> = {
         "Soundcore Q20i headphones",
         "A budget over-ear pair that independent testers treat as the sensible value pick."
       ),
+      why: "", // tester claim removed: not confirmed
       story: "Just good value.",
     },
     {
@@ -113,6 +114,7 @@ export const picks: Record<string, Pick[]> = {
         "Cabeau Evolution S3 neck pillow",
         "Named best travel pillow in several independent tests for a snug, supportive fit."
       ),
+      why: "", // tester claim removed: not confirmed
       story:
         "I have this pillow and it has been the industry standard for many years. I will say, the new-style wrapping neck pillows are also really good, especially when you are in the window seat and can rest your head against the wall of the plane.",
     },

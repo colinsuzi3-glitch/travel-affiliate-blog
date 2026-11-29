@@ -122,7 +122,9 @@ const shelf = [
                   <h3 class="font-display mt-1 text-xl font-medium">
                     {item.name}
                   </h3>
-                  <p class="mt-2 text-sm leading-relaxed">{item.why}</p>
+                  {item.why && (
+                    <p class="mt-2 text-sm leading-relaxed">{item.why}</p>
+                  )}
                   {item.story && (
                     <p class="mt-2 text-sm leading-relaxed">
                       <strong>My take:</strong> {item.story}

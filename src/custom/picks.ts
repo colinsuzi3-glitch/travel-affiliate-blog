@@ -44,7 +44,7 @@ export const picks: Record<string, Pick[]> = {
       name: "SARISUN travel pillow",
       why: "I've used this one, and for me it was a game changer.",
       watchFor:
-        "SARISUN sells more than one version, including ones for seats with or without a headrest. Check which one you're getting.",
+        "The listing for this version shows a built-in eye mask and a strap that attaches to a seat headrest. SARISUN sells other versions, so check which one you're getting.",
     },
     pick(
       "small",

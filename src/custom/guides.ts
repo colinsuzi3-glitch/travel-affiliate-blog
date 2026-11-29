@@ -295,7 +295,7 @@ export const guides: Guide[] = [
           "A contoured eye mask that does not press on your eyelids.",
           "Compression socks for long flights.",
           "A light blanket or wrap, because cabins are cold.",
-          "Hand wipes and a small bottle of sanitiser within the 100 ml rule.",
+          "Hand wipes and a small bottle of sanitizer within the 100 ml rule.",
         ],
       },
     ],

@@ -16,6 +16,7 @@ export type Pick = {
   name: string;
   why: string; // our own words
   watchFor?: string; // an honest caution, shown with the pick
+  story?: string; // Colin's own words
   asin?: string; // fill in when approved
   imageUrl?: string; // load from Amazon's own feed at go-live; never a saved copy
 };
@@ -45,51 +46,76 @@ export const picks: Record<string, Pick[]> = {
       why: "I've used this one, and for me it was a game changer.",
       watchFor:
         "The listing for this version shows a built-in eye mask and a strap that attaches to a seat headrest. SARISUN sells other versions, so check which one you're getting.",
+      story:
+        "You can avoid the dreaded head bob with this mask/pillow setup. I slept well and did not have a stiff neck, which happens so often trying to keep your head balanced in the headrest.",
     },
-    pick(
-      "small",
-      "An eye mask",
-      "LitBear 3D contoured eye mask",
-      "The contoured cups sit off your eyelids, so you can open your eyes under it."
-    ),
+    {
+      ...pick(
+        "small",
+        "An eye mask",
+        "LitBear 3D contoured eye mask",
+        "The contoured cups sit off your eyelids, so you can open your eyes under it."
+      ),
+      story:
+        "There are moments you unconsciously blink or open your eyes while wearing a sleep mask. Having one that is contoured makes room for you to open your eyes without rubbing the back side of the mask.",
+    },
     pick(
       "small",
       "Earplugs",
       "Alpine FlyFit earplugs",
       "Made to ease the pressure feeling on take-off and landing, and reusable many times."
     ),
-    pick(
-      "small",
-      "Hand wipes",
-      "Sani-Hands individually wrapped hand wipes",
-      "Single-use packets that slip into a pocket and skip the liquids rule.",
-      "Check the label for alcohol content and your skin type."
-    ),
-    pick(
-      "small",
-      "Compression socks",
-      "360 Relief compression socks, 15 to 20 mmHg",
-      "A moderate level that suits most people on a long flight.",
-      "Check with a doctor first if you have circulation or vein problems."
-    ),
-    pick(
-      "small",
-      "A light travel blanket",
-      "EverSnug travel blanket",
-      "A packable blanket for cold cabins that doubles as a wrap on arrival."
-    ),
-    pick(
-      "small",
-      "Noise-cancelling headphones",
-      "Soundcore Q20i headphones",
-      "A budget over-ear pair that independent testers treat as the sensible value pick."
-    ),
-    pick(
-      "upgrade",
-      "A supportive neck pillow",
-      "Cabeau Evolution S3 neck pillow",
-      "Named best travel pillow in several independent tests for a snug, supportive fit."
-    ),
+    {
+      ...pick(
+        "small",
+        "Hand wipes",
+        "Sani-Hands individually wrapped hand wipes",
+        "Single-use packets that slip into a pocket and skip the liquids rule.",
+        "Check the label for alcohol content and your skin type."
+      ),
+      story:
+        "Nowadays, a little house cleaning when you take your seat is the best prevention of the dreaded travel cold there is.",
+    },
+    {
+      ...pick(
+        "small",
+        "Compression socks",
+        "360 Relief compression socks, 15 to 20 mmHg",
+        "A moderate level that suits most people on a long flight.",
+        "Check with a doctor first if you have circulation or vein problems."
+      ),
+      story:
+        "Avoid or help mitigate swelling and muscle soreness that happens from flying with lower cabin pressures.",
+    },
+    {
+      ...pick(
+        "small",
+        "A light travel blanket",
+        "EverSnug travel blanket",
+        "A packable blanket for cold cabins that doubles as a wrap on arrival."
+      ),
+      story:
+        "My partner swears by this little luxury. Everyone feels more comfy under their own blanket. This one has its own case and fits neatly around your carry-on handles while you're walking through the airport.",
+    },
+    {
+      ...pick(
+        "small",
+        "Noise-cancelling headphones",
+        "Soundcore Q20i headphones",
+        "A budget over-ear pair that independent testers treat as the sensible value pick."
+      ),
+      story: "Just good value.",
+    },
+    {
+      ...pick(
+        "upgrade",
+        "A supportive neck pillow",
+        "Cabeau Evolution S3 neck pillow",
+        "Named best travel pillow in several independent tests for a snug, supportive fit."
+      ),
+      story:
+        "I have this pillow and it has been the industry standard for many years. I will say, the new-style wrapping neck pillows are also really good, especially when you are in the window seat and can rest your head against the wall of the plane.",
+    },
   ],
   "power-and-plugs": [
     pick(

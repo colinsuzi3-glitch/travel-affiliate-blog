@@ -129,6 +129,11 @@ const guidePicks = (picks[guide.slug] ?? []).map(pick => ({
                     {pick.name}
                   </h3>
                   <p class="mt-2 text-sm leading-relaxed">{pick.why}</p>
+                  {pick.story && (
+                    <p class="mt-2 text-sm leading-relaxed">
+                      <strong>My take:</strong> {pick.story}
+                    </p>
+                  )}
                   {pick.watchFor && (
                     <p class="text-muted-foreground mt-2 text-sm leading-relaxed">
                       Worth knowing: {pick.watchFor}

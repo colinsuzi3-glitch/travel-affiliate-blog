@@ -116,7 +116,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       why: "", // tester claim removed: not confirmed
       story:
-        "I have this pillow and it has been the industry standard for many years. I will say, the new-style wrapping neck pillows are also really good, especially when you are in the window seat and can rest your head against the wall of the plane.",
+        "I have this pillow and it has been a long-time favorite of mine. I will say, the new-style wrapping neck pillows are also really good, especially when you are in the window seat and can rest your head against the wall of the plane.",
     },
   ],
   "power-and-plugs": [

@@ -120,25 +120,37 @@ export const picks: Record<string, Pick[]> = {
     },
   ],
   "power-and-plugs": [
-    pick(
-      "small",
-      "Plug adapters for your destinations",
-      "VYLEE universal travel adapter, 5 in 1",
-      "One adapter with the plug shapes for most countries, plus USB ports.",
-      "It changes the plug shape only, not the voltage."
-    ),
-    pick(
-      "small",
-      "Spare charging cables",
-      "Anker USB-C to USB-C cable, 100 W",
-      "A well-known, widely bought cable that handles phone and laptop charging."
-    ),
-    pick(
-      "small",
-      "A small cable pouch",
-      "Arae double-layer electronics organizer",
-      "Keeps cables, adapters and chargers in one place in your bag."
-    ),
+    {
+      ...pick(
+        "small",
+        "Plug adapters for your destinations",
+        "VYLEE universal travel adapter, 5 in 1",
+        "One adapter with the plug shapes for most countries, plus USB ports.",
+        "It changes the plug shape only, not the voltage."
+      ),
+      story:
+        "These types of adapters are a travel staple. They are simple devices and honestly any of this type works well.",
+    },
+    {
+      ...pick(
+        "small",
+        "Spare charging cables",
+        "Anker USB-C to USB-C cable, 100 W",
+        "A well-known, widely bought cable that handles phone and laptop charging."
+      ),
+      story:
+        "My Anker cables have held up the longest of all my cables. Also, take note that some planes still use the original USB-A, so make sure you have adapters for USB-A to USB-C, as well as standard headphone jack to USB-C if you are using your own wired headphones. Many planes don't support Bluetooth headphones yet.",
+    },
+    {
+      ...pick(
+        "small",
+        "A small cable pouch",
+        "Arae double-layer electronics organizer",
+        "Keeps cables, adapters and chargers in one place in your bag."
+      ),
+      story:
+        "I have the original version of this organizer and it is a must-have. I don't know how many times someone beside me needed a cord that I had on hand and I knew where to find it.",
+    },
     pick(
       "small",
       "A multi-port charger",
@@ -146,26 +158,36 @@ export const picks: Record<string, Pick[]> = {
       "One small block that charges a phone, tablet and laptop together.",
       "Pair it with a plug adapter. It does not change the plug shape."
     ),
-    pick(
-      "small",
-      "A power bank that stays under the carry-on limit",
-      "INIU 10,000 mAh 45 W power bank",
-      "At 10,000 mAh it is well under the 100 Wh carry-on limit and fast-charges a phone.",
-      "Power banks go in carry-on only. Your airline may be stricter than CATSA."
-    ),
-    pick(
-      "small",
-      "A quality dual-voltage hair dryer",
-      "Conair 1600 W folding-handle travel dryer",
-      "A compact folding dryer that is a long-time travel-bag staple.",
-      "Confirm the voltage switch on the product page before you rely on it abroad."
-    ),
-    pick(
-      "small",
-      "A dual-voltage styling tool",
-      "Lovani mini travel flat iron, dual voltage",
-      "A mini flat iron listed as dual voltage, so it needs only a plug adapter."
-    ),
+    {
+      ...pick(
+        "small",
+        "A power bank that stays under the carry-on limit",
+        "INIU 10,000 mAh 45 W power bank",
+        "At 10,000 mAh it is well under the 100 Wh carry-on limit and fast-charges a phone.",
+        "Power banks go in carry-on only. Your airline may be stricter than CATSA."
+      ),
+      story: "These power banks are well bought and used by many travelers.",
+    },
+    {
+      ...pick(
+        "small",
+        "A quality dual-voltage hair dryer",
+        "Conair 1600 W folding-handle travel dryer",
+        "A compact folding dryer that is a long-time travel-bag staple.",
+        "Confirm the voltage switch on the product page before you rely on it abroad."
+      ),
+      story:
+        "My partner prefers the folding handle model but also stated that if we are going somewhere that uses a different voltage than 110 V, then it is easier just to buy a 220 V hair dryer instead of remembering to bring a voltage converter as well, which hasn't always worked anyway.",
+    },
+    {
+      ...pick(
+        "small",
+        "A dual-voltage styling tool",
+        "Lovani mini travel flat iron, dual voltage",
+        "A mini flat iron listed as dual voltage, so it needs only a plug adapter."
+      ),
+      story: "Just a suggestion here.",
+    },
   ],
   "skin-and-sun": [
     pick(

@@ -422,22 +422,25 @@ export const picks: Record<string, Pick[]> = {
     },
   ],
   "worth-saving-for": [
-    pick(
-      "saving",
-      "An exceptional carry-on suitcase",
-      "Travelpro Platinum Elite carry-on spinner",
-      "Named best overall carry-on in several 2026 roundups, with a long warranty.",
-      "Check the exact size against your airline's limits and the current price."
-    ),
+    {
+      tier: "saving",
+      item: "An exceptional carry-on suitcase",
+      name: "Travelpro Platinum Elite carry-on spinner",
+      why: "A carry-on spinner suitcase. Check the current warranty terms before you buy.",
+      watchFor:
+        "Check the exact size against your airline's limits and the current price.",
+      story:
+        "Okay, on my last trip to Brazil, I spoiled myself with this one. The quality was exceptional, and I was tired of getting my hardshell carry-on repaired.",
+    },
     {
       tier: "saving",
       item: "Wired in-ear monitors",
       name: "Letshuoer S12 Ultra wired in-ear monitors",
       why: "Wired earphones listed with a 14.8 mm planar driver and a detachable 2-pin cable.",
       watchFor:
-        "These are wired. They come with two sizes of headphone jack and a USB-C adapter. But the sound quality is unbelievable.",
+        "These are wired. Check which connectors and adapter your version includes. When you wear them, stay alert to traffic and announcements.",
       story:
-        "For the audiophile who wants to block out all the outside noise, these are unbeatable. I love my music, and these let me hear the music in a completely different way and block out all sound around me.",
+        "For the audiophile who wants to cut down outside noise, I find these hard to beat. I love my music, and these let me hear it in a completely different way and tune out much of the sound around me. The sound quality is unbelievable.",
     },
   ],
 };

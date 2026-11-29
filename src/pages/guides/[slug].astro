@@ -230,9 +230,7 @@ const guidePicks = getPicks(guide.slug);
       </details>
 
       <section class="mt-2">
-        <h2 class="font-display text-2xl font-medium">
-          What to look for, by budget
-        </h2>
+        <h2 class="font-display text-2xl font-medium">What to look for</h2>
         <div
           class:list={[
             "mt-4 grid gap-4",
@@ -242,9 +240,6 @@ const guidePicks = getPicks(guide.slug);
           {
             visibleTiers.map(key => (
               <div class="border-border guide-card rounded-2xl border p-6">
-                <p class="guide-text text-xs font-semibold">
-                  {tierLabels[key].range}
-                </p>
                 <h3 class="font-display mt-1 text-xl font-medium">
                   {tierLabels[key].name}
                 </h3>

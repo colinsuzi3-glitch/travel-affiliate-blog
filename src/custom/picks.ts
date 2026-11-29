@@ -241,43 +241,65 @@ export const picks: Record<string, Pick[]> = {
     },
   ],
   "hair-care": [
-    pick(
-      "small",
-      "Travel-size leave-in conditioner",
-      "OUAI travel-size leave-in conditioner spray",
-      "A light leave-in spray in a size that clears the liquids rule."
-    ),
-    pick(
-      "small",
-      "A detangling brush",
-      "Wet Brush Original detangler",
-      "Flexible bristles that work through wet hair without pulling."
-    ),
-    pick(
-      "small",
-      "A satin scrunchie or cap",
-      "Kitsch satin scrunchies",
-      "Gentler on hair than plain elastics, and they pack flat."
-    ),
-    pick(
-      "small",
-      "A satin scrunchie or cap",
-      "YANIBEST double-layer satin sleep bonnet",
-      "A satin bonnet that keeps curls and coils protected overnight in a hotel bed."
-    ),
-    pick(
-      "small",
-      "Shampoo and conditioner bars",
-      "Kitsch rice water shampoo bar and coconut oil conditioner bar",
-      "Solid bars skip the liquids rule and last longer than bottles."
-    ),
-    pick(
-      "small",
-      "A heat protectant",
-      "L'Oréal Paris Dream Lengths Heat Slayer",
-      "A mist-style heat protectant that is easy to find on the road.",
-      "Choose a pump version. Aerosols count as liquids and must be 100 ml or less."
-    ),
+    {
+      ...pick(
+        "small",
+        "Travel-size leave-in conditioner",
+        "OUAI travel-size leave-in conditioner spray",
+        "A light leave-in spray in a size that clears the liquids rule."
+      ),
+      story:
+        "This conditioner has worked well on my long, curly hair. It is difficult to find products that don't dry out my curls, but this has served me well.",
+    },
+    {
+      ...pick(
+        "small",
+        "A detangling brush",
+        "Wet Brush Original detangler",
+        "Flexible bristles that work through wet hair without pulling."
+      ),
+      story: "It's gentle when just getting out of bed.",
+    },
+    {
+      ...pick(
+        "small",
+        "A satin scrunchie or cap",
+        "Kitsch satin scrunchies",
+        "Gentler on hair than plain elastics, and they pack flat."
+      ),
+      story:
+        "Easy to carry, easy to use without damaging my curly and really fine hair.",
+    },
+    {
+      ...pick(
+        "small",
+        "A satin scrunchie or cap",
+        "YANIBEST double-layer satin sleep bonnet",
+        "A satin bonnet that keeps curls and coils protected overnight in a hotel bed."
+      ),
+      story: "Again, gentle on my curls and easy to travel with.",
+    },
+    {
+      ...pick(
+        "small",
+        "Shampoo and conditioner bars",
+        "Kitsch rice water shampoo bar and coconut oil conditioner bar",
+        "Solid bars skip the liquids rule and last longer than bottles."
+      ),
+      story:
+        "If you need a shampoo and conditioner in your carry-on, these bars can be packed and do not count towards your 1 L liquids requirement.",
+    },
+    {
+      ...pick(
+        "small",
+        "A heat protectant",
+        "L'Oréal Paris Dream Lengths Heat Slayer",
+        "A mist-style heat protectant that is easy to find on the road.",
+        "Choose a pump version. Aerosols count as liquids and must be 100 ml or less."
+      ),
+      story:
+        "If you are using a hair dryer or straightener, this protectant is a must in hot climates, especially when your destination is not fully humid tropical.",
+    },
   ],
   "clothes-that-pack-small": [
     pick(

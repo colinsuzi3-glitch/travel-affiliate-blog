@@ -6,6 +6,7 @@ import Footer from "@/components/Footer.astro";
 import { guides, tierLabels } from "@/custom/guides";
 import type { Guide } from "@/custom/guides";
 import { getPicks, amazonUrl } from "@/custom/picks";
+import { AFFILIATE_ACTIVE } from "@/custom/siteFlags";
 import config from "@/config";
 
 export function getStaticPaths() {
@@ -33,7 +34,7 @@ const guidePicks = getPicks(guide.slug);
       href={getRelativeLocaleUrl(locale, "guides")}
       class="text-accent mt-6 inline-block text-sm no-underline hover:underline"
     >
-      All guides
+      The Buying Guide
     </a>
 
     <div
@@ -98,11 +99,13 @@ const guidePicks = getPicks(guide.slug);
           <section class="mt-8">
             <h2 class="font-display text-3xl font-medium">Our picks</h2>
 
-            <p class="text-muted-foreground mt-2 max-w-2xl text-sm leading-relaxed">
-              As an Amazon Associate I earn from qualifying purchases. Links
-              below are affiliate links. Prices change, so check the current
-              price on the retailer's page.
-            </p>
+            {AFFILIATE_ACTIVE && (
+              <p class="text-muted-foreground mt-2 max-w-2xl text-sm leading-relaxed">
+                As an Amazon Associate I earn from qualifying purchases. Links
+                below are affiliate links. Prices change, so check the current
+                price on the retailer's page.
+              </p>
+            )}
             <div class="mt-4 columns-1 gap-4 sm:columns-2 lg:columns-3">
               {guidePicks.map(pick => (
                 <div class="border-border guide-card mb-4 break-inside-avoid rounded-2xl border p-5">
@@ -114,26 +117,34 @@ const guidePicks = getPicks(guide.slug);
                       class="mb-4 aspect-2/3 w-full rounded-xl object-contain"
                     />
                   )}
-                  <p class="guide-text text-xs font-semibold">
-                    {tierLabels[pick.tier].name} · {pick.item}
-                  </p>
+                  <p class="guide-text text-xs font-semibold">{pick.item}</p>
                   <h3 class="font-display mt-1 text-xl font-medium">
                     {pick.name}
                   </h3>
-                  <p class="mt-2 text-sm leading-relaxed">{pick.why}</p>
+                  {pick.why && (
+                    <p class="mt-2 text-sm leading-relaxed">{pick.why}</p>
+                  )}
+                  {pick.story && (
+                    <p class="mt-2 text-sm leading-relaxed">
+                      <strong>{pick.storyLabel ?? "My take"}:</strong>{" "}
+                      {pick.story}
+                    </p>
+                  )}
                   {pick.watchFor && (
                     <p class="text-muted-foreground mt-2 text-sm leading-relaxed">
                       Worth knowing: {pick.watchFor}
                     </p>
                   )}
-                  <a
-                    href={amazonUrl(pick.asin as string)}
-                    rel="sponsored nofollow noopener"
-                    target="_blank"
-                    class="guide-wash guide-text mt-4 inline-block rounded-full px-4 py-2 text-sm font-semibold no-underline"
-                  >
-                    See it on Amazon.ca
-                  </a>
+                  {AFFILIATE_ACTIVE && (
+                    <a
+                      href={amazonUrl(pick.asin as string)}
+                      rel="sponsored nofollow noopener"
+                      target="_blank"
+                      class="guide-wash guide-text mt-4 inline-block rounded-full px-4 py-2 text-sm font-semibold no-underline"
+                    >
+                      See it on Amazon.ca
+                    </a>
+                  )}
                 </div>
               ))}
             </div>
@@ -151,7 +162,6 @@ const guidePicks = getPicks(guide.slug);
                   <tr>
                     <th class="px-4 py-3 font-medium">For</th>
                     <th class="px-4 py-3 font-medium">Our pick</th>
-                    <th class="px-4 py-3 font-medium">Budget</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -159,9 +169,6 @@ const guidePicks = getPicks(guide.slug);
                     <tr class="border-border border-t">
                       <td class="px-4 py-3">{pick.item}</td>
                       <td class="px-4 py-3 font-medium">{pick.name}</td>
-                      <td class="text-muted-foreground px-4 py-3">
-                        {tierLabels[pick.tier].range}
-                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -223,9 +230,7 @@ const guidePicks = getPicks(guide.slug);
       </details>
 
       <section class="mt-2">
-        <h2 class="font-display text-2xl font-medium">
-          What to look for, by budget
-        </h2>
+        <h2 class="font-display text-2xl font-medium">What to look for</h2>
         <div
           class:list={[
             "mt-4 grid gap-4",
@@ -235,9 +240,6 @@ const guidePicks = getPicks(guide.slug);
           {
             visibleTiers.map(key => (
               <div class="border-border guide-card rounded-2xl border p-6">
-                <p class="guide-text text-xs font-semibold">
-                  {tierLabels[key].range}
-                </p>
                 <h3 class="font-display mt-1 text-xl font-medium">
                   {tierLabels[key].name}
                 </h3>
@@ -257,10 +259,13 @@ const guidePicks = getPicks(guide.slug);
           <section class="bg-muted mt-10 max-w-3xl rounded-2xl p-6">
             <h2 class="font-display text-xl font-medium">How we choose</h2>
             <p class="mt-2 text-sm leading-relaxed">
-              We start with the things travelers buy most, keep only those with
-              strong reviews from a large number of buyers, and read what
-              independent testers say. We tell you plainly when we have not
-              tried something yet. We do not show prices, because they change.
+              Some notes here share our own travel experience or a partner's,
+              and the words say so. A packing tip or suggestion is general
+              advice. It does not mean we have used that exact product, so if a
+              card does not say we have, don't assume it. We have not lab-tested
+              anything. Product details can change, so check them with the
+              seller before you buy. We do not show prices on product cards.
+              {!AFFILIATE_ACTIVE && " There are no buying links right now."}
             </p>
           </section>
         )

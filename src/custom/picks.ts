@@ -364,10 +364,10 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Packing cubes",
         "BAGAIL packing cubes set",
-        "A budget cube set that keeps a carry-on organized."
+        "A packing cube set for organizing a carry-on."
       ),
       story:
-        "Yes, they keep the carry-on organized. When you're sitting in the waiting area and you just remembered you want to grab something for the flight, it keeps unpacking your carry-on organized and much quicker.",
+        "Yes, they keep your carry-on organized. When you're in the waiting area and remember something you want for the flight, unpacking is much quicker and stays organized.",
       storyLabel: "Packing tip",
     },
     {
@@ -375,27 +375,28 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "A clear liquids bag",
         "BAGSMART clear toiletry bags, 2-pack",
-        "Clear quart-size bags for the airport liquids check."
+        "A 2-pack of clear toiletry bags. Check that yours is 1 L or less."
       ),
-      story: "This is a requirement now for a lot of airports.",
+      story:
+        "Many airports require carry-on liquids in a clear bag. In Canada, it must be 1 L or less.",
       storyLabel: "Packing tip",
     },
     pick(
       "small",
       "A toiletry bag",
       "BAGSMART hanging toiletry bag",
-      "Hangs on a hook where hotel counters are small."
+      "A hanging toiletry bag for your travel bathroom kit."
     ),
     {
       ...pick(
         "small",
         "A carry-on backpack",
         "MATEIN 40 L expandable carry-on backpack",
-        "A 40 L bag with room to expand, at a friendly price.",
+        "An expandable backpack listed at 40 L. Check its size when expanded too.",
         "Check your airline's size limits before you buy. They differ."
       ),
       story:
-        "Yes, backpacks have made a comeback versus the spinner bags. The backpack is useful on day trips, visiting nature parks or places that will keep you out of the hotel room all day.",
+        "The backpack is useful on day trips, visiting nature parks or places that will keep you out of the hotel room all day.",
       storyLabel: "Packing tip",
     },
     {
@@ -403,10 +404,10 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "A weekender bag",
         "BJLFS weekender bag",
-        "A roomy duffel-style bag for two or three days away."
+        "A weekender bag for short trips."
       ),
       story:
-        "Some flights charge you for any checked bag, so traveling with a weekend bag means you take it with you as a carry-on and avoid the checked bag fees.",
+        "A weekend bag that fits your airline's carry-on limits can help you avoid checked bag fees. Check your fare, because some charge for carry-ons too.",
       storyLabel: "Packing tip",
     },
     {

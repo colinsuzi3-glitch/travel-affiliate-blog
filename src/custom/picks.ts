@@ -194,7 +194,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Travel-size moisturizer and sunscreen",
         "CeraVe Ultra-Light moisturizer SPF 30, travel size",
-        "A light moisturizer with sun protection in a size that clears the liquids rule."
+        "A light moisturizer with sun protection. Check that the container is 100 ml or less."
       ),
       story:
         "I have used different variations of this product. A great facial reset after hours in closed, air-conditioned rooms and airplanes.",
@@ -204,7 +204,7 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Lip balm with sun protection",
         "NIVEA Sun lip balm SPF 30",
-        "A small, cheap balm that is easy to reapply."
+        "A small lip balm with SPF 30."
       ),
       story:
         "Who doesn't have dry lips after being in the sun or battered by A/C?",
@@ -214,7 +214,8 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Cleansing wipes",
         "Neutrogena All-in-One makeup removing wipes",
-        "Fragrance-free wipes for a long flight or a late arrival."
+        "Makeup removing wipes for a long flight or a late arrival.",
+        "Check the label if fragrance matters to you."
       ),
       story: "These have been gentle on my skin and easy to have on hand.",
     },
@@ -233,10 +234,10 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "A refillable set of 100 ml bottles",
         "18-pack silicone travel bottles",
-        "Leak-resistant 100 ml bottles to decant your own favorites."
+        "Silicone bottles for your own favorites. Check each bottle's size and test for leaks before you pack."
       ),
       story:
-        "If you have your go-to products that you want to bring along, these bottles will keep you organized and within your carry-on limits.",
+        "If you have go-to products that you want to bring along, these bottles can help you stay organized. Take only the ones that fit in your 1 L bag, with each container 100 ml or less.",
     },
   ],
   "hair-care": [

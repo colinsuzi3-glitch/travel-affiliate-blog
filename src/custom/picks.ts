@@ -288,11 +288,11 @@ export const picks: Record<string, Pick[]> = {
         "small",
         "Shampoo and conditioner bars",
         "Kitsch rice water shampoo bar and coconut oil conditioner bar",
-        "Solid shampoo and conditioner bars for your carry-on.",
+        "Solid shampoo and conditioner bars.",
         "Screening officers make the final call at the checkpoint."
       ),
       story:
-        "If you need a shampoo and conditioner in your carry-on, these bars can be packed and do not count towards your 1 L liquids requirement.",
+        "If you want to cut down on liquids in your carry-on, consider packing shampoo and conditioner bars.",
       storyLabel: "Packing tip",
     },
     {

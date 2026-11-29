@@ -43,10 +43,10 @@ const liquidsRule: RuleNote = {
 };
 
 const batteryRule: RuleNote = {
-  text: "Spare lithium batteries and power banks go in your carry-on, never your checked bag. Up to 100 Wh is permitted; 100 to 160 Wh needs airline approval, with a limit of two spares. Airlines can set stricter limits on how many power banks you carry and when you may use them, so check yours before you fly.",
+  text: "Spare lithium batteries and power banks go in your carry-on, never your checked bag. CATSA also advises against storing them in overhead bins. Up to 100 Wh is permitted; 100 to 160 Wh needs airline approval, with a limit of two spares. Airlines can set stricter limits on how many power banks you carry and when you may use them, so check yours before you fly.",
   source: "CATSA",
   url: "https://www.catsa-acsta.gc.ca/en/node/8904",
-  lastChecked: "November 24, 2026",
+  lastChecked: "November 29, 2026",
 };
 
 export const guides: Guide[] = [
@@ -132,7 +132,7 @@ export const guides: Guide[] = [
         heading: "Make it fit the 1 L bag",
         points: [
           "Decant favorites into 100 ml containers, or buy travel sizes.",
-          "Solid and stick formats, such as sunscreen sticks, cleansing bars and solid moisturizers, skip the liquid rule altogether.",
+          "Solid and stick formats, such as sunscreen sticks, cleansing bars and solid moisturizers, can cut down on the liquids you carry. Screening officers make the final call.",
           "Keep the bag at the top of your carry-on so it comes out quickly at security.",
         ],
       },
@@ -199,7 +199,7 @@ export const guides: Guide[] = [
       {
         heading: "Make it travel well",
         points: [
-          "Shampoo and conditioner bars skip the liquid rule.",
+          "Shampoo and conditioner bars can cut down on the liquids you carry. Screening officers make the final call.",
           "Aerosols are liquids for the security rule. Go for pump or solid versions.",
           "Any heat tool must suit the voltage where you are going. See the Power and plugs guide.",
         ],

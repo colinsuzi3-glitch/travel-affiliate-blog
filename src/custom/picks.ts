@@ -37,6 +37,15 @@ function pick(
 
 export const picks: Record<string, Pick[]> = {
   "in-the-air": [
+    // Colin has used it (told us Nov 29, 2026), so no "not yet tried" suffix.
+    {
+      tier: "upgrade",
+      item: "A travel pillow with head support",
+      name: "SARISUN travel pillow",
+      why: "I've used this one, and for me it was a game changer.",
+      watchFor:
+        "SARISUN sells more than one version, including ones for seats with or without a headrest. Check which one you're getting.",
+    },
     pick(
       "small",
       "An eye mask",

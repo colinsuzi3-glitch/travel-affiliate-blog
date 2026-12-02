@@ -95,6 +95,27 @@ const guidePicks = getPicks(guide.slug);
       </header>
 
       {
+        guide.photo && (
+          <figure
+            class:list={["mx-auto mt-8", guide.photo.tall ? "max-w-md" : ""]}
+          >
+            <img
+              src={guide.photo.src}
+              alt={guide.photo.alt}
+              loading="lazy"
+              class:list={[
+                "w-full rounded-2xl object-cover",
+                guide.photo.tall ? "aspect-3/4" : "aspect-16/9",
+              ]}
+            />
+            <figcaption class="font-display mt-2 text-center text-lg italic">
+              {guide.photo.caption} · Our photo
+            </figcaption>
+          </figure>
+        )
+      }
+
+      {
         guidePicks.length > 0 && (
           <section class="mt-8">
             <h2 class="font-display text-3xl font-medium">Our picks</h2>

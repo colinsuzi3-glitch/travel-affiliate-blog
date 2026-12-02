@@ -14,6 +14,7 @@ export type Guide = {
   title: string;
   image?: string; // faded header photo
   imagePosition?: string; // CSS object-position
+  photo?: { src: string; alt: string; caption: string; tall?: boolean };
   summary: string;
   audience: string[];
   tint: string;
@@ -126,6 +127,11 @@ export const guides: Guide[] = [
   },
   {
     slug: "skin-and-sun",
+    photo: {
+      src: "/images/palm-beach-reflection.jpg",
+      alt: "Palm trees reflected in wet sand on a quiet beach under a cloudy sky",
+      caption: "Quiet shore",
+    },
     image: "/images/girls-poolside.jpg",
     imagePosition: "center 35%",
     title: "Skin and sun",
@@ -322,6 +328,11 @@ export const guides: Guide[] = [
   },
   {
     slug: "in-the-air",
+    photo: {
+      src: "/images/plane-window-wing.jpg",
+      alt: "An airplane wing above scattered clouds, seen through a cabin window",
+      caption: "Window seat",
+    },
     image: "/images/beach-calm.jpg",
     imagePosition: "center 30%",
     title: "In the air",
@@ -361,6 +372,12 @@ export const guides: Guide[] = [
   },
   {
     slug: "bags-and-packing",
+    photo: {
+      src: "/images/positano-village.jpg",
+      alt: "Pastel houses stacked up a hillside in Positano, with lamps glowing along a wet walkway",
+      caption: "Rainy evening stroll",
+      tall: true,
+    },
     image: "/images/carryon-bag.jpg",
     imagePosition: "center 70%",
     title: "Bags and packing",

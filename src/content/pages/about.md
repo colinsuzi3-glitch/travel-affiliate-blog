@@ -16,3 +16,7 @@ I'm Colin, a photographer at heart, and I started Voando to share the small huma
 ## Images
 
 Many images on this site are AI-generated illustrations. We will label real photographs from our own travels as they are added.
+
+![A pink and orange sunrise-lit sky over a prairie field and old farm sheds](/images/prairie-sunset.jpg)
+
+_Where the journey starts · Our photo_

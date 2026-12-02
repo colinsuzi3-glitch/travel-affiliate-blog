@@ -277,7 +277,7 @@ export const picks: Record<string, Pick[]> = {
       why: "A portable, lighted magnifying mirror for touch-ups on the go.",
       story:
         "This is a must for me. I've used it on the plane at night to freshen up my face, or in the Uber at night on the way to a restaurant or show.",
-      storyLabel: "A traveler's take",
+      storyLabel: "My partner's take",
       asin: "B07YX5G62X",
     },
     {
@@ -406,7 +406,7 @@ export const picks: Record<string, Pick[]> = {
         "Check the size chart and fabric label before you buy."
       ),
       story: "I love traveling in a comfy jogger set for the long trips.",
-      storyLabel: "A traveler's take",
+      storyLabel: "My partner's take",
     },
     {
       ...pick(

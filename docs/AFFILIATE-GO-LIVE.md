@@ -6,7 +6,7 @@ The site ships with **no affiliate links, no product promotion and no affiliate 
 ## Before you apply to Amazon Associates (amazon.ca)
 - Site is public, owned by you, and has robust original content. Amazon's rule of thumb is about 10 posts, recent (within ~60 days).
 - Site name and domain must not contain the word "amazon".
-- No product links or "buy" buttons yet.
+- No affiliate buttons yet. Product IDs may already be in `src/custom/picks.ts`; the buttons stay hidden until sign-up gives you a Store ID. Tagged links are added right after.
 
 ## When you are accepted (or given links)
 1. Add the exact required line, clearly and conspicuously (for example in the footer):

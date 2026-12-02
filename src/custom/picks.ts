@@ -47,6 +47,7 @@ export const picks: Record<string, Pick[]> = {
         "The listing for this version shows a built-in eye mask and a strap that attaches to a seat headrest. Versions can differ, so check which one you're getting.",
       story:
         "For me, this mask and pillow setup stopped the dreaded head bob. I slept well and did not have the stiff neck that so often comes from trying to keep your head balanced in the headrest.",
+      asin: "B0CFV5LZ3R",
     },
     {
       ...pick(

@@ -215,7 +215,7 @@ export const picks: Record<string, Pick[]> = {
       watchFor:
         "Power banks go in carry-on only. Check that your phone and case support magnetic charging.",
       story:
-        "This item just helps keep your airplane seat more organized. There are non-MagSafe versions available, but if you have ever tried holding your phone and portable charger together, and one drops and is dangling by the cord, you know what I mean. It's just one less hassle to worry about in a cramped space. Make sure you have a compatible phone case so this power bank is as convenient to use as possible.",
+        "This item just helps keep being in the airplane seat more organized. There are non-MagSafe-compatible versions available, but if you have ever tried holding your phone and portable charger together, and one drops and is dangling by the cord, you know what I mean. It's just one less hassle to worry about being in a cramped space. Make sure you have the compatible phone case to your phone for this power bank to be as convenient to use as possible.",
       asin: "B0CFDPQXN4",
     },
   ],
@@ -559,7 +559,7 @@ export const picks: Record<string, Pick[]> = {
       watchFor:
         "Check how many bags and which sizes come in the pack. If they are mesh, damp or dirty clothes can pass moisture and smell to the rest of the suitcase.",
       story:
-        "My personal recommendation: packing cubes are great for keeping your luggage neat and organized. I have also had the experience of opening up clothes to a musty smell after being on an extended travel itinerary, and the bags were a little dampened by the time I arrived. I have found mesh laundry bags to be as useful as packing cubes, but they allow the clothes to breathe. Give it a thought to where you are planning to go.",
+        "My personal recommendation: packing cubes are great for keeping your luggage neat and organized. I have also had the experience of opening up clothes to a musty smell after being on an extended travel itinerary, and the bags were a little dampened by the time I arrived. I have found using mesh laundry bags to be as useful as packing cubes, but they allow the clothes to breathe. Give it a thought to where you are planning to go.",
       asin: "B07P62P5DN",
     },
     {

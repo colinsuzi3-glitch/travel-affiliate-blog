@@ -191,9 +191,9 @@ export const guides: Guide[] = [
           heading: "1. On the sand",
           guide: "skin-and-sun",
           pick: "Sand Cloud large Turkish beach towel",
-          label: "My take",
+          label: "My partner's take",
           story:
-            "These are lighter than a beach towel, the sand doesn't stick to them and you just shake them out when you're done. My partner uses hers as a plane blanket as well.",
+            "These are lighter than a beach towel, the sand doesn't stick to them and you just shake them out when you're done. I use mine as a plane blanket as well.",
         },
         {
           heading: "2. On the water",

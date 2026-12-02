@@ -299,7 +299,8 @@ export const picks: Record<string, Pick[]> = {
       watchFor:
         "Check the size, material, color or pattern and washing instructions. Dry it before packing, or carry it separately.",
       story:
-        "These are lighter than a beach towel, the sand doesn't stick to them and you just shake them out when you're done. My partner uses hers as a plane blanket as well.",
+        "These are lighter than a beach towel, the sand doesn't stick to them and you just shake them out when you're done. I use mine as a plane blanket as well.",
+      storyLabel: "My partner's take",
       asin: "B0BJTGLYTT",
     },
   ],

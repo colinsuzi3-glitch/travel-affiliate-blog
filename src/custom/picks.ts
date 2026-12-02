@@ -595,7 +595,8 @@ export const picks: Record<string, Pick[]> = {
       watchFor:
         "Check the exact size against your airline's limits and the current price.",
       story:
-        "Okay, on my last trip to Brazil, I spoiled myself with this one. The quality was exceptional, and I was tired of getting my hardshell carry-on repaired.",
+        "Okay, on my last trip to Brazil, I spoiled myself with this one. The quality was exceptional, and I was tired of getting my hardshell carry-on repaired. Mine is an older model. This link is a current Platinum Elite softside.",
+      asin: "B07DL64SYP",
     },
     {
       tier: "saving",

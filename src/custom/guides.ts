@@ -27,6 +27,19 @@ export type Guide = {
   forHim?: string[];
   tiers: { small: string[]; upgrade: string[]; saving: string[] };
   rules?: RuleNote[];
+  feature?: {
+    title: string;
+    line: string;
+    intro: string;
+    steps: {
+      heading: string;
+      guide: string;
+      pick: string;
+      label: string;
+      story: string;
+    }[];
+    tips: string[];
+  };
 };
 
 export const tierLabels = {
@@ -168,6 +181,42 @@ export const guides: Guide[] = [
       ],
       saving: ["A full travel skin-care routine you will keep using at home"],
     },
+    feature: {
+      title: "Beach and water days",
+      line: "From the sand to the boat ride back.",
+      intro:
+        "A great beach day is easy to love. Sand, salt and a rough ride home are harder on your things. Here is what to pack for it.",
+      steps: [
+        {
+          heading: "1. On the sand",
+          guide: "skin-and-sun",
+          pick: "Sand Cloud large Turkish beach towel",
+          label: "My take",
+          story:
+            "These are lighter than a beach towel, the sand doesn't stick to them and you just shake them out when you're done. My partner uses hers as a plane blanket as well.",
+        },
+        {
+          heading: "2. On the water",
+          guide: "bags-and-packing",
+          pick: "Piscifun waterproof dry bag",
+          label: "My take",
+          story:
+            "I was on a Mexico beach trip many years ago, and a local there offered to drive me and my partner to a private boat-in only beach that his family uses. It was one of the most memorable beach days of my life. Up to the point where my camera got waterlogged from a high sea adventurous ride back to the resort after some rough weather blew in. You'll find a dry bag more useful than you may realize now. I didn't have this bag on that trip. I wish I had.",
+        },
+        {
+          heading: "3. Carrying the camera",
+          guide: "bags-and-packing",
+          pick: "WANDRD PRVKE Lite travel and camera backpack",
+          label: "My take",
+          story:
+            "If you are like me and travel with some good camera gear, consider using a camera dry bag. After I ruined one of my favorite lenses at the beach from sand intrusion, I went to using a weatherproof camera backpack. Obviously, it helps to protect your things from inclement weather, but in a salt environment it is a serious piece of protection. Definitely something to consider.",
+        },
+      ],
+      tips: [
+        "Test a dry bag with something dry inside before trusting it with a camera or phone.",
+        "Pack sun care too: see the sunscreen and lip balm picks on this page.",
+      ],
+    },
     rules: [liquidsRule],
   },
   {
@@ -295,7 +344,7 @@ export const guides: Guide[] = [
           "A contoured eye mask that does not press on your eyelids.",
           "Compression socks for long flights.",
           "A light blanket or wrap, because cabins are cold.",
-          "Hand wipes and a small bottle of sanitizer within the 100 ml rule.",
+          "A small bottle of sanitizer must fit the 100 ml rule, while a pack of hand wipes avoids it altogether.",
         ],
       },
     ],

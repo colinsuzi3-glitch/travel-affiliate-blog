@@ -117,6 +117,27 @@ export const picks: Record<string, Pick[]> = {
       story:
         "I have this pillow and it has been a long-time favorite of mine. I will say, the new-style wrapping neck pillows are also really good, especially when you are in the window seat and can rest your head against the wall of the plane.",
     },
+    {
+      tier: "small",
+      item: "An airplane Bluetooth adapter",
+      name: "Avantree Relay airplane Bluetooth adapter",
+      why: "Plugs into a 3.5 mm seat headphone jack so you can listen on Bluetooth headphones or earbuds.",
+      watchFor: "Your seat needs a headphone output. Charge it before you fly.",
+      story:
+        "I personally have the older AirFly model, but these are simple devices, and I've seen this one in use and it worked well for my seat neighbor. It adapts the wired in-flight entertainment system into a wireless one. Pair your headphones to the adapter and you don't need to unplug your headset every time someone needs to get out of their seat. Some of these adapters allow two devices at the same time.",
+      asin: "B0C3QQ4X6F",
+    },
+    {
+      tier: "small",
+      item: "A phone holder",
+      name: "Rotating airplane phone holder",
+      why: "A rotating phone holder for watching your own screen on a flight.",
+      watchFor:
+        "Check that it fits your phone and case, and follow crew instructions during taxi, take-off and landing.",
+      story:
+        "On my last trip home from Brazil my in-flight entertainment screen froze. This holder was a lifesaver, as I was able to watch some movies I had downloaded on my phone just in case.",
+      asin: "B0D8822366",
+    },
   ],
   "power-and-plugs": [
     {
@@ -186,6 +207,17 @@ export const picks: Record<string, Pick[]> = {
       ),
       story: "Just a suggestion here.",
     },
+    {
+      tier: "small",
+      item: "A magnetic power bank",
+      name: "Anker MagGo magnetic power bank, 10,000 mAh",
+      why: "A magnetic portable charger for MagSafe-compatible phones.",
+      watchFor:
+        "Power banks go in carry-on only. Check that your phone and case support magnetic charging.",
+      story:
+        "This item just helps keep your airplane seat more organized. There are non-MagSafe versions available, but if you have ever tried holding your phone and portable charger together, and one drops and is dangling by the cord, you know what I mean. It's just one less hassle to worry about in a cramped space. Make sure you have a compatible phone case so this power bank is as convenient to use as possible.",
+      asin: "B0CFDPQXN4",
+    },
   ],
   "skin-and-sun": [
     {
@@ -237,6 +269,38 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "If you have go-to products that you want to bring along, these bottles can help you stay organized. Take only the ones that fit in your 1 L bag, with each container 100 ml or less.",
+    },
+    {
+      tier: "small",
+      item: "A lighted mirror",
+      name: "Lighted magnifying handheld mirror",
+      why: "A portable, lighted magnifying mirror for touch-ups on the go.",
+      story:
+        "This is a must for me. I've used it on the plane at night to freshen up my face, or in the Uber at night on the way to a restaurant or show.",
+      storyLabel: "A traveler's take",
+      asin: "B07YX5G62X",
+    },
+    {
+      tier: "small",
+      item: "Travel wipes",
+      name: "Compact travel wipes",
+      why: "Unscented wet wipes in small, pocket-size packs for freshening up on travel days.",
+      watchFor:
+        "Check the pack count before ordering. Even if labeled flushable, it is safest to put wipes in a bin, especially on planes and where plumbing is delicate.",
+      story: "You know, and you will thank me.",
+      storyLabel: "Packing tip",
+      asin: "B0DH3XY69T",
+    },
+    {
+      tier: "small",
+      item: "A beach towel",
+      name: "Sand Cloud large Turkish beach towel",
+      why: "A large Turkish-style towel for the beach, which can also earn its space on other travel days.",
+      watchFor:
+        "Check the size, material, color or pattern and washing instructions. Dry it before packing, or carry it separately.",
+      story:
+        "These are lighter than a beach towel, the sand doesn't stick to them and you just shake them out when you're done. My partner uses hers as a plane blanket as well.",
+      asin: "B0BJTGLYTT",
     },
   ],
   "hair-care": [
@@ -306,6 +370,18 @@ export const picks: Record<string, Pick[]> = {
       story:
         "If you're using a hair dryer or straightener on your trip, consider packing a heat protectant.",
       storyLabel: "Packing tip",
+    },
+    {
+      tier: "small",
+      item: "A hair drying towel",
+      name: "CZZXI microfiber hair drying towels",
+      why: "Microfiber turban towels for drying hair.",
+      watchFor:
+        "Check the number in the pack, the size and the care instructions. Let it dry fully before packing, or carry it in a separate bag.",
+      story:
+        "Why is it some places only give two towels in a single bed room? That leaves my guy with no towel... you know how it is. I travel with a microfiber hair towel so I have my own towel for my hair at all times. Works even better at the beach when I want to cover my ocean-wet curls from the hot sun.",
+      storyLabel: "My partner's take",
+      asin: "B0BQYRVXG2",
     },
   ],
   "clothes-that-pack-small": [
@@ -419,6 +495,94 @@ export const picks: Record<string, Pick[]> = {
       story:
         "For the guys, I use this personally. I don't know how many times I carried my bag on my back and pulled her carry-on behind me.",
     },
+    {
+      tier: "small",
+      item: "A bag tracker",
+      name: "Tile by Life360 tracker",
+      why: "A small Bluetooth tracker to attach to a bag or keys. It works with iPhone and Android through the Life360 app.",
+      watchFor:
+        "It needs a Life360 account, and location details depend on Bluetooth range and nearby users of the network.",
+      story:
+        "They are not perfect, but they do help when your bags don't arrive with you. The airlines may not like that you put a tracker in your bag, but it does help them (even when they don't want to admit it) locate your bag and get it back to you quicker.",
+      asin: "B0D63657GY",
+    },
+    {
+      tier: "small",
+      item: "A travel door lock",
+      name: "Portable travel door lock",
+      why: "A portable lock for added privacy while you are inside your room.",
+      watchFor:
+        "It will not fit every door. Test it on arrival, make sure you can remove it quickly in an emergency, and check your host's or hotel's rules.",
+      story:
+        "In my travels, I have to say that I have stayed in a few less than desirable Airbnbs. When I was traveling through Eastern Europe there was a lot of action outside our door, and I felt a little better having this door lock on hand. I am sure it would prove even more useful in a hotel situation.",
+      asin: "B0GVNDDMVV",
+    },
+    {
+      tier: "upgrade",
+      item: "A carry-on suitcase",
+      name: "LEVEL8 Grace hardside carry-on suitcase",
+      why: "A 20-inch hard-shell carry-on with spinner wheels, a front pocket for electronics and a combination lock.",
+      watchFor:
+        "Check the outside dimensions, including wheels and handle, against your airline's carry-on limit, and check which color and size the link opens.",
+      story:
+        "This is worth saving for. If you are traveling with your laptop, this is the carry-on designed for safe packing and easy access to your device. Your clothing and personal items are kept completely separate from your electronics.",
+      asin: "B07NHZ1Y7Q",
+    },
+    {
+      tier: "upgrade",
+      item: "A camera backpack",
+      name: "WANDRD PRVKE Lite travel and camera backpack",
+      why: "A compact, weather-resistant backpack made for everyday carry, travel and camera gear, with a laptop sleeve.",
+      watchFor:
+        "Check which model, size, color and included extras the link opens, and make sure your laptop and camera fit.",
+      story:
+        "If you are like me and travel with some good camera gear, consider using a camera dry bag. After I ruined one of my favorite lenses at the beach from sand intrusion, I went to using a weatherproof camera backpack. Obviously, it helps to protect your things from inclement weather, but in a salt environment it is a serious piece of protection. Definitely something to consider.",
+      asin: "B09NKWDQ3Z",
+    },
+    {
+      tier: "small",
+      item: "A dry bag",
+      name: "Piscifun waterproof dry bag",
+      why: "A multi-use waterproof bag with an adjustable strap, for water days such as paddleboarding.",
+      watchFor:
+        "Check the size, style and waterproof rating of the version the link opens. Close it as the maker instructs, and test it with something dry inside before trusting it with a camera or phone. It does not replace padding.",
+      story:
+        "I was on a Mexico beach trip many years ago, and a local there offered to drive me and my partner to a private boat-in only beach that his family uses. It was one of the most memorable beach days of my life. Up to the point where my camera got waterlogged from a high sea adventurous ride back to the resort after some rough weather blew in. You'll find a dry bag more useful than you may realize now. I didn't have this bag on that trip. I wish I had.",
+      asin: "B0BBBM5L1N",
+    },
+    {
+      tier: "small",
+      item: "Mesh laundry bags",
+      name: "PrettyCare zippered mesh laundry bags",
+      why: "Zippered bags for keeping underwear and delicates organized in your luggage and together in the wash.",
+      watchFor:
+        "Check how many bags and which sizes come in the pack. If they are mesh, damp or dirty clothes can pass moisture and smell to the rest of the suitcase.",
+      story:
+        "My personal recommendation: packing cubes are great for keeping your luggage neat and organized. I have also had the experience of opening up clothes to a musty smell after being on an extended travel itinerary, and the bags were a little dampened by the time I arrived. I have found mesh laundry bags to be as useful as packing cubes, but they allow the clothes to breathe. Give it a thought to where you are planning to go.",
+      asin: "B07P62P5DN",
+    },
+    {
+      tier: "small",
+      item: "A luggage scale",
+      name: "travel inspira portable luggage scale",
+      why: "A small handheld scale for weighing your suitcase before you leave for the airport.",
+      watchFor:
+        "Check the maximum weight, the units shown and whether a battery is included. Leave yourself a little margin below your airline's limit.",
+      story:
+        "It isn't so easy to know the exact weight of your bags for the flight home. Scales are often not available, and after adding the new souvenirs and other things you've bought to bring home, having a scale at the hotel saves you from being that person in the check-in lineup who just found out their bag is overweight.",
+      asin: "B01CNGXR8K",
+    },
+    {
+      tier: "small",
+      item: "A travel coffee maker",
+      name: "AeroPress Go travel coffee maker",
+      why: "A small, portable manual coffee maker kit for travel, hiking and camping.",
+      watchFor:
+        "You will still need ground coffee and hot water. Check what the kit includes, and let it dry before packing it away.",
+      story:
+        "I have found some places I've stayed didn't have a coffee maker or had really bad coffee. I used AeroPress for a decade, and having a good cup of coffee is important. This one packs up tiny.",
+      asin: "B07YVL8SF3",
+    },
   ],
   "worth-saving-for": [
     {
@@ -440,6 +604,28 @@ export const picks: Record<string, Pick[]> = {
         "These are wired. Check which connectors and adapter your version includes. When you wear them, stay alert to traffic and announcements.",
       story:
         "For the audiophile who wants to cut down outside noise, I find these hard to beat. I love my music, and these let me hear it in a completely different way and tune out much of the sound around me. The sound quality is unbelievable.",
+    },
+    {
+      tier: "saving",
+      item: "A carry-on suitcase",
+      name: "LEVEL8 Grace hardside carry-on suitcase",
+      why: "A 20-inch hard-shell carry-on with spinner wheels, a front pocket for electronics and a combination lock.",
+      watchFor:
+        "Check the outside dimensions, including wheels and handle, against your airline's carry-on limit, and check which color and size the link opens.",
+      story:
+        "This is worth saving for. If you are traveling with your laptop, this is the carry-on designed for safe packing and easy access to your device. Your clothing and personal items are kept completely separate from your electronics.",
+      asin: "B07NHZ1Y7Q",
+    },
+    {
+      tier: "saving",
+      item: "A camera backpack",
+      name: "WANDRD PRVKE Lite travel and camera backpack",
+      why: "A compact, weather-resistant backpack made for everyday carry, travel and camera gear, with a laptop sleeve.",
+      watchFor:
+        "Check which model, size, color and included extras the link opens, and make sure your laptop and camera fit.",
+      story:
+        "If you are like me and travel with some good camera gear, consider using a camera dry bag. After I ruined one of my favorite lenses at the beach from sand intrusion, I went to using a weatherproof camera backpack. Obviously, it helps to protect your things from inclement weather, but in a salt environment it is a serious piece of protection. Definitely something to consider.",
+      asin: "B09NKWDQ3Z",
     },
   ],
 };

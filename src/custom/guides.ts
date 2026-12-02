@@ -425,6 +425,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "worth-saving-for",
+    cardImage: "/images/saving-card.jpg",
     image: "/images/hammock-porch.jpg",
     imagePosition: "center 65%",
     title: "Worth saving for",

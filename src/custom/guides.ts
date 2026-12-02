@@ -14,6 +14,7 @@ export type Guide = {
   title: string;
   image?: string; // faded header photo
   imagePosition?: string; // CSS object-position
+  cardImage?: string; // overrides image on guide cards
   photo?: { src: string; alt: string; caption: string; tall?: boolean };
   summary: string;
   audience: string[];
@@ -227,6 +228,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "hair-care",
+    cardImage: "/images/hair-care-card.jpg",
     image: "/images/girls-poolside.jpg",
     imagePosition: "center 65%",
     title: "Hair care",
@@ -282,6 +284,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "clothes-that-pack-small",
+    cardImage: "/images/pack-small-card.jpg",
     image: "/images/hammock-porch.jpg",
     imagePosition: "center 35%",
     title: "Clothes that pack small",
@@ -328,6 +331,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "in-the-air",
+    cardImage: "/images/air-card.jpg",
     photo: {
       src: "/images/plane-window-wing.jpg",
       alt: "An airplane wing above scattered clouds, seen through a cabin window",
@@ -372,6 +376,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "bags-and-packing",
+    cardImage: "/images/bags-card.jpg",
     photo: {
       src: "/images/positano-village.jpg",
       alt: "Pastel houses stacked up a hillside in Positano, with lamps glowing along a wet walkway",

@@ -33,11 +33,11 @@ const locale = Astro.currentLocale ?? config.site.lang;
             {guide.image && (
               <div class="relative">
                 <img
-                  src={guide.image}
+                  src={guide.cardImage ?? guide.image}
                   alt=""
                   loading="lazy"
                   class="aspect-4/5 w-full object-cover"
-                  style={`object-position: ${guide.imagePosition ?? "center"}`}
+                  style={`object-position: ${guide.cardImage ? "center" : (guide.imagePosition ?? "center")}`}
                 />
               </div>
             )}

@@ -67,6 +67,7 @@ const batteryRule: RuleNote = {
 export const guides: Guide[] = [
   {
     slug: "power-and-plugs",
+    cardImage: "/images/power-card.jpg",
     image: "/images/carryon-bag.jpg",
     imagePosition: "center 30%",
     title: "Power and plugs",

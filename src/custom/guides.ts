@@ -128,6 +128,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "skin-and-sun",
+    cardImage: "/images/beach-walk-card.jpg",
     photo: {
       src: "/images/palm-beach-reflection.jpg",
       alt: "Palm trees reflected in wet sand on a quiet beach under a cloudy sky",

@@ -495,6 +495,7 @@ export const picks: Record<string, Pick[]> = {
         "Check your laptop's size and your airline's bag limits. Security staff may still ask you to take your laptop out.",
       story:
         "For the guys, I use this personally. I don't know how many times I carried my bag on my back and pulled her carry-on behind me.",
+      asin: "B006HFJA12",
     },
     {
       tier: "small",
@@ -605,6 +606,7 @@ export const picks: Record<string, Pick[]> = {
         "These are wired. Check which connectors and adapter your version includes. When you wear them, stay alert to traffic and announcements.",
       story:
         "For the audiophile who wants to cut down outside noise, I find these hard to beat. I love my music, and these let me hear it in a completely different way and tune out much of the sound around me. The sound quality is unbelievable.",
+      asin: "B0H2LFV1ZR",
     },
     {
       tier: "saving",

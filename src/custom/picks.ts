@@ -58,13 +58,17 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "There are moments you unconsciously blink or open your eyes while wearing a sleep mask. Having one that is contoured makes room for you to open your eyes without rubbing the back side of the mask.",
+      asin: "B0BW3P4ZVB",
     },
-    pick(
-      "small",
-      "Earplugs",
-      "Alpine FlyFit earplugs",
-      "Earplugs to pack for your flight."
-    ),
+    {
+      ...pick(
+        "small",
+        "Earplugs",
+        "Alpine FlyFit earplugs",
+        "Earplugs to pack for your flight."
+      ),
+      asin: "B00C589DKI",
+    },
     {
       ...pick(
         "small",
@@ -75,6 +79,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "Nowadays, a little house cleaning when you take your seat is a smart habit.",
+      asin: "B00E8QDBR6",
     },
     {
       ...pick(
@@ -86,6 +91,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "Compression socks can help reduce foot and leg swelling on a long flight.",
+      asin: "B0CGJB4M15",
     },
     {
       ...pick(
@@ -96,6 +102,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "My partner swears by this little luxury. Everyone feels more comfy under their own blanket. This one has its own case and fits neatly around your carry-on handles while you're walking through the airport.",
+      asin: "B08P8FKQ6T",
     },
     {
       ...pick(
@@ -106,6 +113,7 @@ export const picks: Record<string, Pick[]> = {
       ),
 
       story: "Just good value.",
+      asin: "B0C3KWT5V6",
     },
     {
       ...pick(
@@ -117,6 +125,7 @@ export const picks: Record<string, Pick[]> = {
 
       story:
         "I have this pillow and it has been a long-time favorite of mine. I will say, the new-style wrapping neck pillows are also really good, especially when you are in the window seat and can rest your head against the wall of the plane.",
+      asin: "B079X5FTZR",
     },
     {
       tier: "small",
@@ -161,6 +170,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "My Anker cables have held up the longest of all my cables. Check the ports on your devices and plane seat, and pack adapters to match. Don't count on the seat screen supporting Bluetooth headphones.",
+      asin: "B09LCD851Z",
     },
     {
       ...pick(
@@ -171,14 +181,18 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "I have the original version of this organizer and it is a must-have. I don't know how many times someone beside me needed a cord that I had on hand and I knew where to find it.",
+      asin: "B09Y88QB9C",
     },
-    pick(
-      "small",
-      "A multi-port charger",
-      "Anker Nano 70 W 3-port USB-C charger",
-      "A charger listed at 70 W with 3 USB-C ports.",
-      "If your destination uses a different plug, you will also need a plug adapter."
-    ),
+    {
+      ...pick(
+        "small",
+        "A multi-port charger",
+        "Anker Nano 70 W 3-port USB-C charger",
+        "A charger listed at 70 W with 3 USB-C ports.",
+        "If your destination uses a different plug, you will also need a plug adapter."
+      ),
+      asin: "B0F8VMY7TD",
+    },
     {
       ...pick(
         "small",
@@ -187,6 +201,7 @@ export const picks: Record<string, Pick[]> = {
         "A 10,000 mAh power bank. Check that the label shows a rating of 100 Wh or less.",
         "Pack power banks in your carry-on. Your airline may limit how many you carry and when you use them."
       ),
+      asin: "B0D4YH5RR4",
     },
     {
       ...pick(
@@ -198,6 +213,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "My partner prefers the folding handle model but also stated that if we are going somewhere that uses 220 to 240 V, then it is easier just to buy a 220 V hair dryer instead of remembering to bring a voltage converter as well, which hasn't always worked anyway.",
+      asin: "B0GV4XGJBN",
     },
     {
       ...pick(
@@ -207,6 +223,7 @@ export const picks: Record<string, Pick[]> = {
         "A mini flat iron listed as dual voltage. Before using only a plug adapter, check that your exact model's label says 100-240 V."
       ),
       story: "Just a suggestion here.",
+      asin: "B078339BL2",
     },
     {
       tier: "small",
@@ -230,6 +247,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "I have used different variations of this product. A great facial reset after hours in closed, air-conditioned rooms and airplanes.",
+      asin: "B087GNKY8B",
     },
     {
       ...pick(
@@ -240,6 +258,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "Who doesn't have dry lips after being in the sun or battered by A/C?",
+      asin: "B00JABIBW4",
     },
     {
       ...pick(
@@ -250,6 +269,7 @@ export const picks: Record<string, Pick[]> = {
         "Check the label if fragrance matters to you."
       ),
       story: "These have been gentle on my skin and easy to have on hand.",
+      asin: "B081DHVFW1",
     },
     {
       ...pick(
@@ -260,6 +280,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "Super convenient, and all the products are neatly arranged in their own packet for travel and fit inside the 1 L clear plastic tote that makes getting through airport security simple.",
+      asin: "B07ZVXK5K9",
     },
     {
       ...pick(
@@ -270,6 +291,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "If you have go-to products that you want to bring along, these bottles can help you stay organized. Take only the ones that fit in your 1 L bag, with each container 100 ml or less.",
+      asin: "B0BZWMJM2F",
     },
     {
       tier: "small",
@@ -316,6 +338,7 @@ export const picks: Record<string, Pick[]> = {
       story:
         "This conditioner has worked well on my partner's long, curly hair. It is difficult to find products that don't dry out those curls, but this one has served well.",
       storyLabel: "My partner's experience",
+      asin: "B0H1NLYTKQ",
     },
     {
       ...pick(
@@ -326,6 +349,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story: "My partner finds it gentle when just getting out of bed.",
       storyLabel: "My partner's experience",
+      asin: "B09RG8Q3C3",
     },
     {
       ...pick(
@@ -337,6 +361,7 @@ export const picks: Record<string, Pick[]> = {
       story:
         "My partner finds these easy to carry and easy to use without damaging curly, really fine hair.",
       storyLabel: "My partner's experience",
+      asin: "B0798RWHC9",
     },
     {
       ...pick(
@@ -348,6 +373,7 @@ export const picks: Record<string, Pick[]> = {
       story:
         "Again, my partner finds it gentle on curls and easy to travel with.",
       storyLabel: "My partner's experience",
+      asin: "B0BLYFFMSV",
     },
     {
       ...pick(
@@ -409,6 +435,7 @@ export const picks: Record<string, Pick[]> = {
       ),
       story: "I love traveling in a comfy jogger set for the long trips.",
       storyLabel: "My partner's take",
+      asin: "B0D8PRFBY3",
     },
     {
       ...pick(
@@ -433,6 +460,7 @@ export const picks: Record<string, Pick[]> = {
       story:
         "I'm constantly giving my man things to hold for me, items to carry. He also uses the hoodie to keep warm hanging out in the airport at night or if he feels cold on the plane.",
       storyLabel: "My partner's take",
+      asin: "B0HG5R5L4T",
     },
   ],
   "bags-and-packing": [
@@ -446,6 +474,7 @@ export const picks: Record<string, Pick[]> = {
       story:
         "Yes, they keep your carry-on organized. When you're in the waiting area and remember something you want for the flight, unpacking is much quicker and stays organized.",
       storyLabel: "Packing tip",
+      asin: "B08S35399Y",
     },
     {
       ...pick(
@@ -457,13 +486,17 @@ export const picks: Record<string, Pick[]> = {
       story:
         "Many airports require carry-on liquids in a clear bag. In Canada, it must be 1 L or less.",
       storyLabel: "Packing tip",
+      asin: "B0BFR2C7Y1",
     },
-    pick(
-      "small",
-      "A toiletry bag",
-      "BAGSMART hanging toiletry bag",
-      "A hanging toiletry bag for your travel bathroom kit."
-    ),
+    {
+      ...pick(
+        "small",
+        "A toiletry bag",
+        "BAGSMART hanging toiletry bag",
+        "A hanging toiletry bag for your travel bathroom kit."
+      ),
+      asin: "B07SK29291",
+    },
     {
       ...pick(
         "small",
@@ -475,6 +508,7 @@ export const picks: Record<string, Pick[]> = {
       story:
         "The backpack is useful on day trips, visiting nature parks or places that will keep you out of the hotel room all day.",
       storyLabel: "Packing tip",
+      asin: "B07P1SFHK3",
     },
     {
       ...pick(
@@ -486,6 +520,7 @@ export const picks: Record<string, Pick[]> = {
       story:
         "A weekend bag that fits your airline's carry-on limits can help you avoid checked bag fees. Check your fare, because some charge for carry-ons too.",
       storyLabel: "Packing tip",
+      asin: "B0C4Y89LV9",
     },
     {
       tier: "upgrade",

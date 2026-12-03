@@ -27,8 +27,9 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
+      // Utility pages carry a noindex tag, so keep them out of the sitemap too
       filter: page =>
-        config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
+        !/\/(archives|search|tags)(\/|$)/.test(new URL(page).pathname),
     }),
     inlineTocDeprecation(),
   ],

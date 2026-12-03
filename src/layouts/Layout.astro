@@ -13,6 +13,8 @@ type Props = {
   description?: string;
   ogImage?: string;
   canonicalURL?: string;
+  noindex?: boolean;
+  structuredData?: object;
 };
 
 const { site } = config;
@@ -22,6 +24,8 @@ const {
   description = site.description,
   ogImage = resolveDefaultOgImagePath(config),
   canonicalURL = new URL(Astro.url.pathname, Astro.site).href,
+  noindex = false,
+  structuredData,
 } = Astro.props;
 
 const socialImageURL = new URL(ogImage, Astro.site ?? Astro.url);
@@ -59,6 +63,17 @@ const rssHref = getAssetPath("rss.xml");
     <meta name="description" content={description} />
     <meta name="author" content={site.author} />
     <link rel="sitemap" href={getAssetPath("sitemap-index.xml")} />
+
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    {
+      structuredData && (
+        <script
+          type="application/ld+json"
+          is:inline
+          set:html={JSON.stringify(structuredData).replace(/</g, "\\u003c")}
+        />
+      )
+    }
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />

@@ -59,7 +59,16 @@ const doors = [
 ];
 ---
 
-<Layout>
+<Layout
+  title={`${config.site.title}: Travel Gear, Carry-On Beauty and Travel Stories`}
+  description="Carry-on beauty, plug adapters, bags and flight comforts for women and the people they travel with, plus honest stories from the road."
+  structuredData={{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: config.site.title,
+    url: config.site.url,
+  }}
+>
   <Header wide />
   <main
     id="main-content"

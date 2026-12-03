@@ -12,6 +12,8 @@ export type RuleNote = {
 export type Guide = {
   slug: string;
   title: string;
+  seoTitle: string; // browser tab and search result headline
+  seoDescription: string; // search result snippet
   image?: string; // faded header photo
   imagePosition?: string; // CSS object-position
   cardImage?: string; // overrides image on guide cards
@@ -67,6 +69,9 @@ const batteryRule: RuleNote = {
 export const guides: Guide[] = [
   {
     slug: "power-and-plugs",
+    seoTitle: "Travel Plug Adapters, Converters and Power Banks",
+    seoDescription:
+      "Plug adapter or voltage converter? How to check dual-voltage hair tools, pack power banks in your carry-on and charge safely abroad.",
     cardImage: "/images/power-card.jpg",
     image: "/images/carryon-bag.jpg",
     imagePosition: "center 30%",
@@ -129,6 +134,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "skin-and-sun",
+    seoTitle: "Carry-On Skincare and Sunscreen for Travel",
+    seoDescription:
+      "Pack skincare and sunscreen within the 100 ml carry-on rule: moisturizer, after-sun care, lip protection and beach day picks.",
     cardImage: "/images/beach-walk-card.jpg",
     photo: {
       src: "/images/palm-beach-reflection.jpg",
@@ -230,6 +238,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "hair-care",
+    seoTitle: "Travel Hair Care by Hair Type, Carry-On Friendly",
+    seoDescription:
+      "Travel hair care for curly, coily, fine, color-treated and short hair, plus shampoo bars and heat tools that suit your destination.",
     cardImage: "/images/hair-care-card.jpg",
     image: "/images/girls-poolside.jpg",
     imagePosition: "center 65%",
@@ -286,6 +297,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "clothes-that-pack-small",
+    seoTitle: "Wrinkle-Resistant Travel Clothes That Pack Small",
+    seoDescription:
+      "How to pack for a trip in one carry-on with light, quick-drying, wrinkle-resistant layers and swimwear for her and for him.",
     cardImage: "/images/pack-small-card.jpg",
     image: "/images/hammock-porch.jpg",
     imagePosition: "center 35%",
@@ -333,6 +347,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "in-the-air",
+    seoTitle: "Long-Haul Flight Essentials for Comfort and Sleep",
+    seoDescription:
+      "Neck pillows, contoured eye masks, compression socks, wipes and other small comforts that make a long flight easier.",
     cardImage: "/images/air-card.jpg",
     photo: {
       src: "/images/plane-window-wing.jpg",
@@ -378,6 +395,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "bags-and-packing",
+    seoTitle: "Carry-On Bags, Packing Cubes and Weekenders",
+    seoDescription:
+      "How to choose a carry-on backpack, suitcase or weekender, use packing cubes and pack your liquids so security is easy.",
     cardImage: "/images/bags-card.jpg",
     photo: {
       src: "/images/positano-village.jpg",
@@ -426,6 +446,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "worth-saving-for",
+    seoTitle: "Luggage and Travel Pieces Worth Saving For",
+    seoDescription:
+      "How to decide whether a quality carry-on, handbag, weekender or travel jacket is worth it: cost per trip, warranty and weight.",
     cardImage: "/images/saving-card.jpg",
     image: "/images/hammock-porch.jpg",
     imagePosition: "center 65%",

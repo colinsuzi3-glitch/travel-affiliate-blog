@@ -25,8 +25,23 @@ const guidePicks = getPicks(guide.slug);
 ---
 
 <Layout
-  title={`${guide.title} | ${config.site.title}`}
-  description={guide.summary}
+  title={`${guide.seoTitle} | ${config.site.title}`}
+  description={guide.seoDescription}
+  ogImage={guide.cardImage ?? guide.image}
+  structuredData={{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      ["Home", "/"],
+      ["The Buying Guide", "/guides/"],
+      [guide.title, `/guides/${guide.slug}/`],
+    ].map(([name, path], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+      item: new URL(path, config.site.url).href,
+    })),
+  }}
 >
   <Header wide />
   <main id="main-content" class="mx-auto my-1 w-full max-w-6xl px-4 pb-12">

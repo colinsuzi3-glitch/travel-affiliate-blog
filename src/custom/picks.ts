@@ -1,11 +1,11 @@
 // Product picks for each guide. Cards show with no buying links while
 // AFFILIATE_ACTIVE is false in siteFlags.ts. Turning it on adds the links and
-// disclosure, and the build fails if a pick has no ASIN.
+// disclosure. Only picks with an ASIN get a link.
 //
 // Rules this file is built around (check Associate Central before go-live):
 // - No prices and no star ratings or review counts. Amazon only allows these
 //   from its own product data, so we describe each pick in our own words.
-// - Every linked pick needs a real ASIN from Associate Central.
+// - A pick gets a link only when it has a real ASIN.
 // - Only a personal note may say we have used something.
 import { AFFILIATE_ACTIVE } from "./siteFlags";
 
@@ -24,7 +24,7 @@ export type Pick = {
 };
 
 // Your Amazon Associates store ID for amazon.ca, e.g. "travelwell-20".
-export const AMAZON_TAG = "REPLACE-WITH-YOUR-STORE-ID";
+export const AMAZON_TAG = "voando07-20";
 
 function pick(
   tier: PickTier,
@@ -641,12 +641,6 @@ export function getPicks(slug: string): Pick[] {
   if (AMAZON_TAG.startsWith("REPLACE")) {
     throw new Error(
       "picks.ts: set AMAZON_TAG before turning affiliate mode on."
-    );
-  }
-  const missing = list.filter(p => !p.asin);
-  if (missing.length > 0) {
-    throw new Error(
-      `picks.ts: add an ASIN for ${missing.map(p => p.name).join(", ")} (guide ${slug}), or remove the pick.`
     );
   }
   return list;

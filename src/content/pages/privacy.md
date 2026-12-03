@@ -3,7 +3,7 @@ title: "Privacy"
 description: "What information Voando handles when you visit or email, and the choices you have."
 ---
 
-_Effective date: November 28, 2026_
+_Effective date: December 2, 2026_
 
 Voando (shoptravelingwell.com) is based in Edmonton, Alberta, Canada. This page explains what information is handled when you visit or contact me.
 
@@ -29,7 +29,7 @@ The site has no accounts, comment forms or checkout, and I have not added advert
 
 ## Other websites
 
-If you choose a link such as **Save to Pinterest**, you go to another company's service. Its own privacy policy applies there.
+If you choose a link such as **Save to Pinterest** or **See it on Amazon.ca**, you go to another company's service. Its own privacy policy applies there. Amazon links are affiliate links: Amazon may use cookies or similar tools to record that you came from this site.
 
 ## Services outside Canada
 

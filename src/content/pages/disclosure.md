@@ -13,13 +13,13 @@ Voando is supported by affiliate links. If you click a link to a retailer or bra
 - **Rules change.** Airline and airport rules, such as liquids limits, are checked on the date shown on each page. Check with your airline and airport before you fly.
 - **Voltage and safety.** For electric products we share the maker's stated voltage range. Always check the product label and manual before plugging in abroad.
 
-## Programs
+## Amazon
 
-We may take part in affiliate programs run by retailers and affiliate networks. The specific programs we use will be listed here as they are approved.
+As an Amazon Associate I earn from qualifying purchases.
 
 ## Images
 
-Many images on this site are AI-generated illustrations. They are not photographs of real customers and do not represent real endorsements.
+Many images on this site are AI-generated illustrations. Others are real photographs from our own travels.
 
 ## Questions
 

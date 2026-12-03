@@ -156,10 +156,11 @@ export const picks: Record<string, Pick[]> = {
         "Plug adapters for your destinations",
         "VYLEE universal travel adapter, 5 in 1",
         "A universal travel plug adapter.",
-        "It changes the plug shape only, not the voltage."
+        "It changes the plug shape only, not the voltage. The seller says it is not for high-power appliances such as hair dryers and straighteners. We didn't see Brazil named in the listing, so don't assume it fits Brazil's Type N sockets."
       ),
       story:
         "These types of adapters are a travel staple. They are simple devices.",
+      asin: "B0CX1NWRZL",
     },
     {
       tier: "upgrade",

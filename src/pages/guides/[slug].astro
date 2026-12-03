@@ -120,7 +120,7 @@ const guidePicks = getPicks(guide.slug);
           <section class="mt-8">
             <h2 class="font-display text-3xl font-medium">Our picks</h2>
 
-            {AFFILIATE_ACTIVE && (
+            {AFFILIATE_ACTIVE && guidePicks.some(p => p.asin) && (
               <p class="text-muted-foreground mt-2 max-w-2xl text-sm leading-relaxed">
                 As an Amazon Associate I earn from qualifying purchases. Links
                 below are affiliate links. Prices change, so check the current
@@ -156,9 +156,9 @@ const guidePicks = getPicks(guide.slug);
                       Worth knowing: {pick.watchFor}
                     </p>
                   )}
-                  {AFFILIATE_ACTIVE && (
+                  {AFFILIATE_ACTIVE && pick.asin && (
                     <a
-                      href={amazonUrl(pick.asin as string)}
+                      href={amazonUrl(pick.asin)}
                       rel="sponsored nofollow noopener"
                       target="_blank"
                       class="guide-wash guide-text mt-4 inline-block rounded-full px-4 py-2 text-sm font-semibold no-underline"

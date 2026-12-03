@@ -12,7 +12,8 @@ const items = [
     short: "Travelpro carry-on",
     asin: "B07DL64SYP",
     badge: "Featured Carry-On",
-    best: "Trips where you want a rolling carry-on",
+    choice: "More built-in features",
+    best: "Travelers who want more built-in features",
     size: ["3.5 kg", "59.7 × 36.8 × 22.9 cm", "46 L"],
     key: "Expandable softside with 8 wheels",
     pros: [
@@ -24,36 +25,36 @@ const items = [
     icon: '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 16V7h16v9"/><rect x="15" y="16" width="34" height="38" rx="6"/><path d="M24 25v20M32 25v20M40 25v20"/><circle cx="22" cy="58" r="2"/><circle cx="42" cy="58" r="2"/></svg>',
   },
   {
-    name: "SwissGear 1900 ScanSmart laptop backpack",
-    short: "SwissGear backpack",
-    asin: "B006HFJA12",
-    badge: null,
-    best: "Carrying a laptop through the airport",
-    size: ["1.43 kg", "47 × 33.7 × 22.9 cm", "31 L"],
-    key: "Lay-flat laptop compartment",
+    name: "Samsonite Uplift softside carry-on",
+    short: "Samsonite Uplift",
+    asin: "B0DFCY95PX",
+    choice: "The lightest bag",
+    best: "A lighter expandable softside",
+    size: ["2.59 kg", "59.7 × 38.1 × 26 cm", "Capacity: not confirmed"],
+    key: "Lightest of the three, and expandable",
     pros: [
-      "Lay-flat laptop section designed for screening",
-      "Listed to fit 17-inch laptops",
-      "Trolley sleeve to sit on a rolling bag",
+      "Lightest of the three, at 2.59 kg",
+      "Expandable, with a removable wet pouch",
+      "Handle adjusts to several heights",
     ],
-    note: "Check your laptop's size. Security staff may still ask you to take it out.",
-    icon: '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 15c0-12 18-12 18 0"/><path d="M14 56V30c0-10 8-16 18-16s18 6 18 16v26z"/><rect x="21" y="38" width="22" height="18" rx="3"/><path d="M25 28h14"/></svg>',
+    note: "We haven't tried this one. Check its outside size against your airline's limit.",
+    icon: '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 16V7h16v9"/><rect x="15" y="16" width="34" height="38" rx="6"/><path d="M24 25v20M32 25v20M40 25v20"/><circle cx="22" cy="58" r="2"/><circle cx="42" cy="58" r="2"/></svg>',
   },
   {
-    name: "VYLEE universal travel adapter, 5 in 1",
-    short: "VYLEE adapter",
-    asin: "B0CX1NWRZL",
-    badge: null,
-    best: "Charging several devices abroad",
-    size: ["100 g", "6.9 × 5.4 × 5.3 cm"],
-    key: "2 USB-A, 2 USB-C and 1 AC socket",
+    name: "Amazon Basics 20-inch softside carry-on",
+    short: "Amazon Basics carry-on",
+    asin: "B07BL617SX",
+    choice: "The smallest bag",
+    best: "A simple, smaller bag",
+    size: ["2.81 kg", "51.8 × 37.8 × 20.8 cm", "26 to 32 L (listing differs)"],
+    key: "TSA lock and spinner wheels",
     pros: [
-      "Small and light",
-      "Charges up to 5 devices",
-      "Seller lists Type A, C, G and I plugs",
+      "Smallest outside size of the three",
+      "Built-in TSA lock",
+      "Lighter than the Travelpro, at 2.81 kg",
     ],
-    note: "Changes plug shape, not voltage. Not for hair dryers or straighteners. Brazil is not named in the listing we checked.",
-    icon: '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6v13M41 6v13"/><rect x="14" y="19" width="36" height="28" rx="8"/><path d="M32 47v11"/><path d="M25 31h4M35 31h4"/></svg>',
+    note: "We haven't tried this one. The listing shows two different capacities.",
+    icon: '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 16V7h16v9"/><rect x="15" y="16" width="34" height="38" rx="6"/><path d="M24 25v20M32 25v20M40 25v20"/><circle cx="22" cy="58" r="2"/><circle cx="42" cy="58" r="2"/></svg>',
   },
 ];
 const button =
@@ -61,8 +62,8 @@ const button =
 ---
 
 <Layout
-  title={`Three travel picks compared | ${config.site.title}`}
-  description="A quick comparison of a carry-on, a laptop backpack and a travel plug adapter."
+  title={`Three carry-ons compared | ${config.site.title}`}
+  description="A featured carry-on compared with two simpler softside carry-ons."
 >
   <Header wide />
   <main id="main-content" class="mx-auto w-full max-w-6xl px-4 pb-12">
@@ -77,8 +78,30 @@ const button =
       )
     }
     <h1 class="font-display mt-8 text-4xl font-medium">
-      Three travel picks, side by side
+      Three carry-ons, side by side
     </h1>
+
+    <fieldset class="mt-6">
+      <legend class="font-display text-xl font-medium">
+        What matters most to you?
+      </legend>
+      <div class="mt-3 flex flex-wrap gap-2">
+        {
+          items.map(item => (
+            <button
+              type="button"
+              data-choose={item.asin}
+              aria-pressed="false"
+              class="border-accent aria-pressed:bg-accent aria-pressed:text-accent-foreground cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold"
+            >
+              {item.choice}
+            </button>
+          ))
+        }
+      </div>
+      <p id="choice-result" aria-live="polite" class="mt-3 text-sm font-medium">
+      </p>
+    </fieldset>
 
     <h2 class="font-display mt-8 text-2xl font-medium">Quick comparison</h2>
     <div class="border-border mt-3 overflow-x-auto rounded-2xl border">
@@ -99,7 +122,11 @@ const button =
         <tbody>
           {
             items.map(item => (
-              <tr class="border-border border-t">
+              <tr
+                data-item={item.asin}
+                data-name={item.short}
+                class="border-border data-[chosen]:bg-muted border-t"
+              >
                 <th scope="row" class="px-4 py-3 font-medium">
                   {item.name}
                 </th>
@@ -139,8 +166,9 @@ const button =
       {
         items.map(item => (
           <article
+            data-item={item.asin}
             class:list={[
-              "relative flex flex-col rounded-2xl border p-5 pt-7",
+              "data-[chosen]:ring-accent relative flex flex-col rounded-2xl border p-5 pt-7 data-[chosen]:ring-4",
               item.badge ? "border-accent border-2" : "border-border",
             ]}
           >
@@ -174,4 +202,29 @@ const button =
     </div>
   </main>
   <Footer wide />
+  <script>
+    function setupChooser() {
+      const buttons =
+        document.querySelectorAll<HTMLButtonElement>("[data-choose]");
+      const result = document.getElementById("choice-result");
+      buttons.forEach(button => {
+        button.onclick = () => {
+          const id = button.dataset.choose;
+          buttons.forEach(b =>
+            b.setAttribute("aria-pressed", String(b === button))
+          );
+          document.querySelectorAll<HTMLElement>("[data-item]").forEach(el => {
+            el.toggleAttribute("data-chosen", el.dataset.item === id);
+          });
+          const row = document.querySelector<HTMLElement>(
+            `tr[data-item="${id}"]`
+          );
+          if (result && row)
+            result.textContent = `Look at the ${row.dataset.name}. It is highlighted below.`;
+        };
+      });
+    }
+    document.addEventListener("astro:page-load", setupChooser);
+    setupChooser();
+  </script>
 </Layout>

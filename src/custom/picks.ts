@@ -162,6 +162,16 @@ export const picks: Record<string, Pick[]> = {
         "These types of adapters are a travel staple. They are simple devices.",
     },
     {
+      tier: "upgrade",
+      item: "A travel voltage converter",
+      name: "AceChef 2300 W travel voltage converter",
+      why: "A converter with a label rating of 90-250 V in and 90-120 V out.",
+      watchFor:
+        "Brazil uses the Type N plug, with a hexagonal socket shape, so pack a plug that fits it. The listing we found doesn't name Brazil among its plug adapters. Check your device's label and the converter's manual before plugging in, especially heating tools like hair dryers.",
+      story: "It worked well for my Europe trip.",
+      asin: "B0GKFZ1H41",
+    },
+    {
       ...pick(
         "small",
         "Spare charging cables",

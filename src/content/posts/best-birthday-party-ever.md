@@ -8,8 +8,13 @@ draft: false
 tags:
   - reaching-out
   - wonder
+ogImage: ../../assets/images/trancoso-beach.jpg
 description: I travel with the philosophy to travel with an open heart and curious mind.
 ---
+
+![Foamy surf and old wooden posts standing in the sea under a blue sky](../../assets/images/trancoso-beach.jpg)
+
+*Trancoso, Brazil*
 
 I travel with the philosophy to travel with an open heart and curious mind. I was strolling through a central market in the small coastal town of Trancoso and stopped to look at some hammocks. A local approached me and we struck up a casual conversation as I was still learning the country's language. The woman mentioned that she was looking for things to use as decoration for her young son's birthday. I had some Canada pins on me and offered her one. At the end of our conversation I was invited to the birthday party and to give the pin to her son myself. Very random but what a great opportunity to learn about the culture and people.
 

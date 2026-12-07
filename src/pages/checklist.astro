@@ -1,0 +1,234 @@
+---
+// Free carry-on checklist, linked from the signup email. No menu, phone first.
+import Layout from "@/layouts/Layout.astro";
+import Logo from "@/components/Logo.astro";
+
+const sections: {
+  title: string;
+  items: string[];
+  link?: { label: string; href: string };
+}[] = [
+  {
+    title: "Before you pack",
+    items: [
+      "Passport valid for your destination, plus any visa or entry form",
+      "Travel insurance details saved",
+      "Your airline's carry-on size and weight limits checked",
+      "Plug type and voltage at your destination checked",
+    ],
+  },
+  {
+    title: "The 1 L liquids bag",
+    items: [
+      "Every liquid, gel and aerosol in a container of 100 ml or less",
+      "All of them in one clear, resealable 1 L bag",
+      "Sunscreen and lip balm with sun protection",
+      "Moisturizer and after-sun care",
+      "Hair care for your hair type",
+      "Bag packed on top, easy to pull out",
+    ],
+    link: {
+      label: "See skin and sun picks",
+      href: "https://shoptravelingwell.com/guides/skin-and-sun/",
+    },
+  },
+  {
+    title: "Power and tech",
+    items: [
+      "Power bank and spare batteries in your carry-on, never in checked luggage",
+      "Power bank rating checked: up to 100 Wh is permitted; 100 to 160 Wh needs airline approval",
+      "Plug adapter",
+      "Hair tools labeled 100-240 V, or left at home",
+      "Phone charger and a spare cable",
+    ],
+    link: {
+      label: "See power and plug picks",
+      href: "https://shoptravelingwell.com/guides/power-and-plugs/",
+    },
+  },
+  {
+    title: "In the air",
+    items: [
+      "Eye mask and earplugs",
+      "Compression socks",
+      "A warm layer or wrap",
+      "Hand wipes",
+      "Empty water bottle, to fill after security",
+      "Medication, in your carry-on",
+    ],
+    link: {
+      label: "See in-the-air picks",
+      href: "https://shoptravelingwell.com/guides/in-the-air/",
+    },
+  },
+  {
+    title: "Clothes for a sunny escape",
+    items: [
+      "Tops and bottoms that all mix together",
+      "Swimwear, with one set in your carry-on",
+      "One outfit that works day and night",
+      "Shoes for walking, dinner and the beach",
+    ],
+    link: {
+      label: "See clothes that pack small",
+      href: "https://shoptravelingwell.com/guides/clothes-that-pack-small/",
+    },
+  },
+  {
+    title: "Money and backup",
+    items: [
+      "Bank and credit cards",
+      "Some cash",
+      "Emergency contacts, including your card and bank numbers",
+    ],
+  },
+  {
+    title: "Everyday basics",
+    items: [
+      "Toothbrush and toothpaste (toothpaste goes in the 1 L bag)",
+      "Deodorant",
+      "Period products",
+    ],
+  },
+  {
+    title: "Clothing basics",
+    items: ["Underwear", "Sleepwear", "Socks"],
+  },
+  {
+    title: "Sun and sight",
+    items: ["Sunglasses", "Sun hat", "Spare glasses or contact lenses"],
+  },
+  {
+    title: "Health",
+    items: ["A small first-aid kit"],
+  },
+];
+---
+
+<Layout
+  title="Carry-On Packing Checklist | Voando"
+  description="A free carry-on packing checklist from Voando."
+  noindex
+>
+  <main id="main-content" class="checklist mx-auto w-full max-w-2xl px-4 pb-10">
+    <header class="pt-4 text-center">
+      <Logo class="mx-auto size-24" />
+      <h1 class="font-display mt-2 text-3xl font-medium">
+        Carry-On Packing Checklist
+      </h1>
+      <p class="text-muted-foreground mt-1 text-sm">
+        Tick it off, zip it up, and leave room for the unexpected.
+      </p>
+      <a
+        href="/voando-carry-on-checklist.pdf"
+        download
+        class="bg-gold text-gold-foreground mt-4 inline-flex min-h-11 items-center rounded-full px-5 text-sm font-bold no-underline print:hidden"
+        >Download the PDF</a
+      >
+    </header>
+
+    <div class="cols mt-6">
+      {
+        sections.map(section => (
+          <section class="mb-5 break-inside-avoid">
+            <h2 class="font-display border-accent border-b-2 pb-1 text-xl font-medium">
+              {section.title}
+            </h2>
+            <ul class="mt-2 list-none space-y-2 p-0">
+              {section.items.map(item => (
+                <li>
+                  <label class="flex items-start gap-3 text-sm">
+                    <input type="checkbox" class="mt-1 size-4 shrink-0" />
+                    <span>{item}</span>
+                  </label>
+                </li>
+              ))}
+            </ul>
+            {section.link && (
+              <a
+                href={section.link.href}
+                class="text-accent mt-2 inline-block text-sm font-bold"
+              >
+                {section.link.label} →
+              </a>
+            )}
+          </section>
+        ))
+      }
+    </div>
+
+    <section class="text-muted-foreground mt-2 break-inside-avoid text-xs">
+      <h2 class="text-sm font-bold">Good to know</h2>
+      <p class="mt-1">
+        Security rules here were checked on December 7, 2026, for Canadian
+        airports. Other countries and airlines can differ, and rules change, so
+        check before you fly: <a
+          class="underline"
+          href="https://www.catsa-acsta.gc.ca/en/travel-tips/what-can-bring-through-airport-security"
+          >CATSA, what you can bring</a
+        >. Screening officers make the final call.
+      </p>
+      <p class="mt-2">
+        Questions or a travel story to share? hello@shoptravelingwell.com
+      </p>
+    </section>
+  </main>
+</Layout>
+
+<style is:global>
+  @media print {
+    @page {
+      size: letter;
+      margin: 12mm;
+    }
+    html,
+    body {
+      background: #fff !important;
+      color: #222 !important;
+    }
+    .checklist {
+      max-width: none;
+      padding: 0;
+    }
+    .checklist header {
+      padding: 0;
+    }
+    .checklist header svg,
+    .checklist header img {
+      width: 56px;
+      height: 56px;
+    }
+    .checklist .cols {
+      columns: 2;
+      column-gap: 10mm;
+      margin-top: 4mm;
+    }
+    .checklist .cols section {
+      margin-bottom: 2mm;
+    }
+    .checklist ul > * + * {
+      margin-top: 0;
+    }
+    .checklist ul {
+      margin-top: 1mm;
+    }
+    .checklist li input {
+      width: 11px;
+      height: 11px;
+      margin-top: 2px;
+    }
+    .checklist section p {
+      margin-top: 1mm;
+    }
+    .checklist li label,
+    .checklist .cols a {
+      font-size: 10.5px;
+    }
+    .checklist h2 {
+      font-size: 14px;
+    }
+    .checklist h1 {
+      font-size: 22px;
+    }
+  }
+</style>

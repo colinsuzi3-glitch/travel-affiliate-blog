@@ -19,7 +19,7 @@ As an Amazon Associate I earn from qualifying purchases.
 
 ## Images
 
-Many images on this site are AI-generated illustrations. Others are real photographs from our own travels.
+Some images are AI-generated; others are my own photos.
 
 ## Questions
 

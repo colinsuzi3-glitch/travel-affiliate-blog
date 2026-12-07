@@ -23,7 +23,7 @@ Making the list doesn't always mean we've used it. "My take" means I have, and "
 
 ## Images
 
-Many images on this site are AI-generated illustrations. Others are real photographs from our own travels.
+Some of these images are AI-generated, and many of them are my own photos and creations, inspired by the many places I have traveled to or stayed at. Our world reveals so much beauty, creativity and inspiration, and I plan on experiencing and capturing as much as I can.
 
 ![A pink and orange sunrise-lit sky over a prairie field and old farm sheds](/images/prairie-sunset.jpg)
 

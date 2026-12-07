@@ -1,0 +1,33 @@
+---
+// Shown after a subscriber confirms their email. No menu, phone first.
+import Layout from "@/layouts/Layout.astro";
+import Logo from "@/components/Logo.astro";
+---
+
+<Layout
+  title="You're confirmed | Voando"
+  description="Your email is confirmed."
+  noindex
+>
+  <main
+    id="main-content"
+    class="mx-auto w-full max-w-md px-4 pt-8 pb-10 text-center"
+  >
+    <Logo class="mx-auto size-28" />
+    <h1 class="font-display mt-4 text-3xl font-medium">You're confirmed!</h1>
+    <p class="mt-3">
+      Your Carry-On Packing Checklist is on its way to your inbox. Safe travels
+      from Voando.
+    </p>
+    <a
+      href="/checklist/"
+      class="bg-gold text-gold-foreground mt-6 flex min-h-12 items-center justify-center rounded-full px-5 font-bold no-underline"
+      >Open the checklist now</a
+    >
+    <a
+      href="/guides/"
+      class="border-accent mt-3 flex min-h-12 items-center justify-center rounded-full border-2 px-5 font-bold no-underline"
+      >Browse the buying guides</a
+    >
+  </main>
+</Layout>

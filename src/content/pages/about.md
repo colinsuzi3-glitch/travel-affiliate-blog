@@ -13,6 +13,14 @@ I'm Colin, a photographer at heart, and I started Voando to share the small huma
 - **Travel notes for her, for him and for the two of you.** Packing light, looking and feeling well on the road, and what makes a trip easier.
 - **Packing notes.** Plain guidance on carry-on and liquids rules, with the date we last checked them.
 
+## How we choose
+
+You'll hear two voices here. Most of the picks and reviews are mine. For women's products, you'll hear from my Brazilian partner, who knows her beauty.
+
+Our first question is simple: is there a real need for this in our lives? If not, we leave it out.
+
+Making the list doesn't always mean we've used it. "My take" means I have, and "My partner's take" shares her view. If a card has neither, please don't assume either of us has tried it.
+
 ## Images
 
 Many images on this site are AI-generated illustrations. Others are real photographs from our own travels.

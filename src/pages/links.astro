@@ -1,0 +1,167 @@
+---
+// Social bio landing page: no menu, built for phones.
+import Layout from "@/layouts/Layout.astro";
+import Logo from "@/components/Logo.astro";
+import { guides } from "@/custom/guides";
+
+// Swap these when a new Reel posts. Newest goes first.
+const featured = [
+  {
+    icon: "🔌",
+    title: "Traveling with your hair appliances?",
+    action: "Check voltage compatibility before you plug in",
+    href: "/guides/power-and-plugs/",
+  },
+  {
+    icon: "🧴",
+    title: "Pack your 1 L liquids bag",
+    action: "See skin and sun picks",
+    href: "/guides/skin-and-sun/",
+  },
+  {
+    icon: "💌",
+    title: "Would you have said yes?",
+    action: "Read the story",
+    href: "/posts/best-birthday-party-ever/",
+  },
+];
+---
+
+<Layout
+  title="Voando links: latest Reels, buying guides and packing checklist"
+  description="What you saw in our latest Reels, our buying guides and a free carry-on packing checklist."
+  noindex
+>
+  <main id="main-content" class="mx-auto w-full max-w-md px-4 pb-10">
+    <header class="pt-4 text-center">
+      <Logo class="mx-auto size-28" />
+      <p class="text-muted-foreground mt-2 text-sm">
+        Picks from our own travels and opinions.
+      </p>
+      <a
+        href="#checklist"
+        class="border-accent bg-blossom/40 mt-3 inline-flex min-h-11 items-center gap-2 rounded-full border-2 px-5 text-sm font-bold no-underline"
+      >
+        ✉️ Free packing checklist below <span aria-hidden="true">↓</span>
+      </a>
+    </header>
+
+    <section class="mt-5">
+      <h1 class="font-display text-2xl font-medium">
+        Featured in the Latest Voando Reels
+      </h1>
+      <p class="text-muted-foreground mt-1 text-xs">
+        As an Amazon Associate I earn from qualifying purchases.
+      </p>
+      <div class="mt-3 grid gap-3">
+        {
+          featured.map((item, i) => (
+            <a
+              href={item.href}
+              class:list={[
+                "flex min-h-16 items-center gap-3 rounded-2xl px-4 py-3 no-underline",
+                i === 0
+                  ? "bg-gold text-gold-foreground"
+                  : "border-accent bg-muted border",
+              ]}
+            >
+              <span class="text-2xl" aria-hidden="true">
+                {item.icon}
+              </span>
+              <span class="flex-1">
+                <span class="block text-sm font-bold">{item.title}</span>
+                <span class="block text-xs">{item.action}</span>
+              </span>
+              <span aria-hidden="true">→</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mt-8">
+      <h2 class="font-display text-2xl font-medium">
+        Shop by what you're packing
+      </h2>
+      <div class="mt-3 grid grid-cols-2 gap-3">
+        {
+          guides.map((guide, i) => (
+            <a
+              href={`/guides/${guide.slug}/`}
+              class:list={[
+                "bg-muted block overflow-hidden rounded-2xl border-b-4 no-underline",
+                i === guides.length - 1 && guides.length % 2 && "col-span-2",
+              ]}
+              style={`border-color:${guide.color}`}
+            >
+              <img
+                src={guide.cardImage ?? guide.image}
+                alt=""
+                loading="lazy"
+                class:list={[
+                  "w-full object-cover",
+                  i === guides.length - 1 && guides.length % 2
+                    ? "aspect-5/2"
+                    : "aspect-square",
+                ]}
+              />
+              <span class="font-display block px-3 py-2 text-base leading-tight">
+                {guide.title}
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section
+      id="checklist"
+      class="bg-sage/25 mt-8 scroll-mt-4 rounded-2xl p-3 text-center"
+    >
+      {
+        /* MailerLite form: heading, email box, spam check and thank-you message. */
+      }
+      <div class="ml-embedded" data-form="ZQBHGH"></div>
+      <p
+        class="text-muted-foreground mt-2 flex flex-wrap justify-center gap-x-3 text-xs"
+      >
+        <a
+          class="underline"
+          href="https://preview.mailerlite.io/forms/2853946/206231155145442735/share"
+          >Form not showing? Open it here</a
+        >
+        <a class="underline" href="/privacy/">Privacy</a>
+      </p>
+    </section>
+
+    <script is:inline>
+      (function (w, d, e, u, f, l, n) {
+        w[f] =
+          w[f] ||
+          function () {
+            (w[f].q = w[f].q || []).push(arguments);
+          };
+        l = d.createElement(e);
+        l.async = 1;
+        l.src = u;
+        n = d.getElementsByTagName(e)[0];
+        n.parentNode.insertBefore(l, n);
+      })(
+        window,
+        document,
+        "script",
+        "https://assets.mailerlite.com/js/universal.js",
+        "ml"
+      );
+      ml("account", "2853946");
+    </script>
+
+    <footer
+      class="text-muted-foreground mt-8 flex justify-center gap-5 text-xs"
+    >
+      <a href="/disclosure/">Disclosure</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/contact/">Contact</a>
+    </footer>
+  </main>
+</Layout>

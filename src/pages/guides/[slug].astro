@@ -166,6 +166,16 @@ const guidePicks = getPicks(guide.slug);
                       {pick.story}
                     </p>
                   )}
+                  {pick.bestFor && (
+                    <p class="mt-3 text-sm leading-relaxed">
+                      <strong>Best for:</strong> {pick.bestFor}
+                    </p>
+                  )}
+                  {pick.skipIf && (
+                    <p class="mt-1 text-sm leading-relaxed">
+                      <strong>Skip if:</strong> {pick.skipIf}
+                    </p>
+                  )}
                   {pick.watchFor && (
                     <p class="text-muted-foreground mt-2 text-sm leading-relaxed">
                       Worth knowing: {pick.watchFor}
@@ -176,9 +186,9 @@ const guidePicks = getPicks(guide.slug);
                       href={amazonUrl(pick.asin)}
                       rel="sponsored nofollow noopener"
                       target="_blank"
-                      class="guide-wash guide-text mt-4 inline-block rounded-full px-4 py-2 text-sm font-semibold no-underline"
+                      class="bg-gold text-gold-foreground mt-4 block rounded-full px-5 py-3 text-center font-bold no-underline hover:opacity-90"
                     >
-                      See it on Amazon.ca
+                      See it on Amazon.ca →
                     </a>
                   )}
                 </div>

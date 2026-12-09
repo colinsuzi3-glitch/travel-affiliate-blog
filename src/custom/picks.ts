@@ -366,6 +366,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "This conditioner has worked well on my partner's long, curly hair. It is difficult to find products that don't dry out those curls, but this one has served well.",
+      bestFor: "curls that tend to dry out on the road.",
+      skipIf: "your go-to leave-in already fits the 100 ml rule.",
       storyLabel: "My partner's experience",
       asin: "B0H1NLYTKQ",
     },
@@ -377,6 +379,8 @@ export const picks: Record<string, Pick[]> = {
         "A detangling brush."
       ),
       story: "My partner finds it gentle when just getting out of bed.",
+      bestFor: "gentle detangling first thing.",
+      skipIf: "you prefer a wide-tooth comb.",
       storyLabel: "My partner's experience",
       asin: "B09RG8Q3C3",
     },
@@ -389,6 +393,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "My partner finds these easy to carry and easy to use without damaging curly, really fine hair.",
+      bestFor: "tying back curly or fine hair gently.",
+      skipIf: "you need a very firm hold.",
       storyLabel: "My partner's experience",
       asin: "B0798RWHC9",
     },
@@ -401,6 +407,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "Again, my partner finds it gentle on curls and easy to travel with.",
+      bestFor: "protecting curls overnight.",
+      skipIf: "you don't like sleeping in a cap.",
       storyLabel: "My partner's experience",
       asin: "B0BLYFFMSV",
     },
@@ -414,6 +422,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "If you want to cut down on liquids in your carry-on, consider packing shampoo and conditioner bars.",
+      bestFor: "cutting down liquids in your carry-on.",
+      skipIf: "you'd rather not give up your liquid shampoo.",
       storyLabel: "Packing tip",
     },
     {
@@ -426,6 +436,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "If you're using a hair dryer or straightener on your trip, consider packing a heat protectant.",
+      bestFor: "trips with a dryer or straightener.",
+      skipIf: "you're air-drying the whole trip.",
       storyLabel: "Packing tip",
     },
     {
@@ -437,6 +449,8 @@ export const picks: Record<string, Pick[]> = {
         "Check the number in the pack, the size and the care instructions. Let it dry fully before packing, or carry it in a separate bag.",
       story:
         "Why is it some places only give two towels in a single bed room? That leaves my guy with no towel... you know how it is. I travel with a microfiber hair towel so I have my own towel for my hair at all times. Works even better at the beach when I want to cover my ocean-wet curls from the hot sun.",
+      bestFor: "having your own hair towel at the hotel or beach.",
+      skipIf: "the towels where you're staying are enough.",
       storyLabel: "My partner's take",
       asin: "B0BQYRVXG2",
     },

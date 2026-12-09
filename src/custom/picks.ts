@@ -430,15 +430,16 @@ export const picks: Record<string, Pick[]> = {
       ...pick(
         "small",
         "A heat protectant",
-        "L'Oréal Paris Dream Lengths Heat Slayer",
+        "L'Oréal Paris Dream Lengths Frizz Eraser Serum, 100 ml",
         "A heat protectant for your travel hair routine.",
         "Pump sprays and aerosols both count as liquids. In your carry-on, pack containers of 100 ml or less in your 1 L bag."
       ),
       story:
         "If you're using a hair dryer or straightener on your trip, consider packing a heat protectant.",
-      bestFor: "trips with a dryer or straightener.",
-      skipIf: "you're air-drying the whole trip.",
+      bestFor: "heat styling and frizz with only a carry-on.",
+      skipIf: "you're after a spray.",
       storyLabel: "Packing tip",
+      asin: "B082LXP644",
     },
     {
       tier: "small",

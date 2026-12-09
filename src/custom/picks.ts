@@ -19,6 +19,8 @@ export type Pick = {
   watchFor?: string; // an honest caution, shown with the pick
   story?: string; // Colin's own words
   storyLabel?: string; // defaults to "My take"
+  bestFor?: string;
+  skipIf?: string; // finishes the sentence "Skip if ..."
   asin?: string; // fill in when approved
   imageUrl?: string; // load from Amazon's own feed at go-live; never a saved copy
 };
@@ -258,6 +260,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "I have used different variations of this product. A great facial reset after hours in closed, air-conditioned rooms and airplanes.",
+      bestFor: "one light face step on travel days.",
+      skipIf: "you want a dedicated beach sunscreen.",
       asin: "B087GNKY8B",
     },
     {
@@ -269,6 +273,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "Who doesn't have dry lips after being in the sun or battered by A/C?",
+      bestFor: "sun and dry plane air.",
+      skipIf: "you already carry a lip balm with SPF.",
       asin: "B00JABIBW4",
     },
     {
@@ -280,6 +286,8 @@ export const picks: Record<string, Pick[]> = {
         "Check the label if fragrance matters to you."
       ),
       story: "These have been gentle on my skin and easy to have on hand.",
+      bestFor: "taking off makeup after a late arrival.",
+      skipIf: "you avoid single-use wipes.",
       asin: "B081DHVFW1",
     },
     {
@@ -291,6 +299,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "Super convenient, and all the products are neatly arranged in their own packet for travel and fit inside the 1 L clear plastic tote that makes getting through airport security simple.",
+      bestFor: "a ready-made routine for your 1 L bag.",
+      skipIf: "you already have products you love.",
       asin: "B07ZVXK5K9",
     },
     {
@@ -302,6 +312,8 @@ export const picks: Record<string, Pick[]> = {
       ),
       story:
         "If you have go-to products that you want to bring along, these bottles can help you stay organized. Take only the ones that fit in your 1 L bag, with each container 100 ml or less.",
+      bestFor: "bringing your own favorites.",
+      skipIf: "you don't want to fill and leak-test bottles.",
       asin: "B0BZWMJM2F",
     },
     {
@@ -312,6 +324,8 @@ export const picks: Record<string, Pick[]> = {
       story:
         "This is a must for me. I've used it on the plane at night to freshen up my face, or in the Uber at night on the way to a restaurant or show.",
       storyLabel: "My partner's take",
+      bestFor: "touch-ups in low light.",
+      skipIf: "your bag is already tight.",
       asin: "B07YX5G62X",
     },
     {
@@ -323,6 +337,8 @@ export const picks: Record<string, Pick[]> = {
         "Check the pack count before ordering. Even if labeled flushable, it is safest to put wipes in a bin, especially on planes and where plumbing is delicate.",
       story: "You know, and you will thank me.",
       storyLabel: "Packing tip",
+      bestFor: "freshening up on long travel days.",
+      skipIf: "you already pack wipes that do the job.",
       asin: "B0DH3XY69T",
     },
     {
@@ -335,6 +351,8 @@ export const picks: Record<string, Pick[]> = {
       story:
         "These are lighter than a beach towel, the sand doesn't stick to them and you just shake them out when you're done. I use mine as a plane blanket as well.",
       storyLabel: "My partner's take",
+      bestFor: "beach days, with a second job on the plane.",
+      skipIf: "you like a thick, plush towel.",
       asin: "B0BJTGLYTT",
     },
   ],

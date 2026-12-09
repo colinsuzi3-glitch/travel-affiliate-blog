@@ -6,6 +6,7 @@ import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Card from "@/components/Card.astro";
+import ChecklistSignup from "@/components/ChecklistSignup.astro";
 import { getSortedPosts } from "@/utils/getSortedPosts";
 import { getPostUrl } from "@/utils/getPostPaths";
 import { useTranslations } from "@/i18n";
@@ -37,6 +38,8 @@ const storyTypes = [
 const doors = [
   {
     title: "For her",
+    slug: "skin-and-sun",
+    action: "See skin and sun picks",
     text: "Skin, hair and makeup know-how for the carry-on: what fits, what passes security and what travels well.",
     tint: "bg-blossom/15 text-foreground",
     image: "/images/carryon-bag.jpg",
@@ -44,6 +47,8 @@ const doors = [
   },
   {
     title: "For him",
+    slug: "clothes-that-pack-small",
+    action: "See clothes that pack small",
     text: "Packing and grooming notes for him: simple, tidy and easy to feel good about.",
     tint: "bg-ocean/10 text-foreground",
     image: "/images/him-beach-towel.jpg",
@@ -51,6 +56,8 @@ const doors = [
   },
   {
     title: "With her girls",
+    slug: "bags-and-packing",
+    action: "See bags and packing picks",
     text: "Group trips made easy: who packs what, what clears security, and how to keep everyone's budget and plans happy.",
     tint: "bg-gold/20 text-foreground",
     image: "/images/girls-poolside.jpg",
@@ -76,64 +83,99 @@ const doors = [
     data-home-path={homePath}
     class="mx-auto my-1 w-full max-w-6xl px-4"
   >
-    <section
-      id="hero"
-      class="grid items-center gap-8 py-10 md:grid-cols-2 md:py-16"
-    >
-      <div>
-        <p class="text-accent mb-3 text-sm font-medium tracking-wide">
-          Stories and practical notes for the way you travel
-        </p>
-        <h1 class="font-display text-4xl leading-tight font-medium sm:text-5xl">
-          Travel well.<br />Feel well.
-        </h1>
-        <p class="text-muted-foreground mt-5 max-w-md text-lg leading-relaxed">
-          Travel with an open heart and bring something beautiful home. Honest
-          stories from the road, and practical notes for those who love to
-          explore.
-        </p>
-        <div class="mt-7 flex flex-wrap gap-3">
-          <a
-            href={getRelativeLocaleUrl(locale, "posts")}
-            class="bg-gold text-gold-foreground rounded-full px-6 py-3 text-sm font-medium no-underline transition-opacity hover:opacity-90"
-          >
-            Read the Journal
-          </a>
-          <a
-            href={getRelativeLocaleUrl(locale, "about")}
-            class="border-border hover:border-accent hover:text-accent rounded-full border px-6 py-3 text-sm font-medium no-underline transition-colors"
-          >
-            About Voando
-          </a>
-        </div>
-      </div>
-      <div class="overflow-hidden rounded-2xl">
+    <section id="hero" class="pt-2 pb-4 md:pt-6">
+      <div class="relative overflow-hidden rounded-2xl">
         <img
-          src="/images/hammock-porch.jpg"
-          width="1248"
-          height="832"
-          alt="A couple laughing together in a rope hammock under palm trees, with the sea behind them"
-          class="aspect-4/3 w-full object-cover"
+          src="/images/rio-copacabana-view.jpg"
+          alt="Green headlands and the curve of Copacabana beach in Rio de Janeiro, seen from above through low cloud"
+          class="absolute inset-0 h-full w-full object-cover object-[55%_center] md:object-[center_65%]"
           fetchpriority="high"
         />
+        <div
+          class="absolute inset-0 bg-linear-to-b from-black/60 via-transparent to-black/70"
+        >
+        </div>
+        <div
+          class="relative flex min-h-[35rem] flex-col p-5 text-white md:min-h-[32rem] md:p-10"
+        >
+          <p class="font-display text-xl italic drop-shadow">Where to next?</p>
+          <h1
+            class="font-display mt-1 text-4xl leading-tight font-medium drop-shadow sm:text-5xl"
+          >
+            Travel well.<br />Feel well.
+          </h1>
+          <div class="mt-auto flex flex-col gap-3 pt-5 sm:flex-row">
+            <a
+              href="#shop"
+              class="bg-gold text-gold-foreground rounded-full px-6 py-3 text-center font-bold no-underline hover:opacity-90"
+            >
+              Shop the Buying Guide
+            </a>
+            <a
+              href="#checklist"
+              class="rounded-full border-2 border-white bg-black/30 px-6 py-3 text-center font-bold text-white no-underline"
+            >
+              Free packing checklist
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 text-lg leading-relaxed">
+        Plugs, sun care, bags and flight comforts for those who love to explore.
+      </p>
+      <p class="text-muted-foreground mt-1 text-sm">
+        Picks from our own travels and opinions.
+      </p>
+      <p class="text-muted-foreground mt-2 text-xs">
+        As an Amazon Associate I earn from qualifying purchases.
+      </p>
+    </section>
+
+    <section id="shop" class="scroll-mt-4 py-8">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <h2 class="font-display text-3xl font-medium">The Buying Guide</h2>
+        <a
+          href={getRelativeLocaleUrl(locale, "guides")}
+          class="text-accent text-sm font-medium no-underline hover:underline"
+        >
+          See the full guide
+        </a>
+      </div>
+      <div class="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        {
+          guides.map(guide => (
+            <a
+              href={getRelativeLocaleUrl(locale, `guides/${guide.slug}`)}
+              style={`--guide:${guide.color};--guide-ink:${guide.ink}`}
+              class="guide guide-wash guide-card hover:border-accent block overflow-hidden rounded-2xl border border-transparent no-underline transition-colors"
+            >
+              {guide.image && (
+                <img
+                  src={guide.cardImage ?? guide.image}
+                  alt=""
+                  loading="lazy"
+                  class="aspect-square w-full object-cover"
+                  style={`object-position: ${guide.cardImage ? "center" : (guide.imagePosition ?? "center")}`}
+                />
+              )}
+              <div class="p-3 sm:p-5">
+                <h3 class="font-display text-lg leading-tight font-medium">
+                  {guide.title}
+                </h3>
+                <span class="guide-route mt-2" />
+                <p class="mt-2 hidden text-sm leading-relaxed sm:block">
+                  {guide.summary}
+                </p>
+              </div>
+            </a>
+          ))
+        }
       </div>
     </section>
 
-    <figure class="relative mb-10 overflow-hidden rounded-2xl">
-      <img
-        src="/images/rio-copacabana-view.jpg"
-        alt="Green headlands and the curve of Copacabana beach in Rio de Janeiro, seen from above through low cloud"
-        loading="lazy"
-        class="aspect-21/9 w-full object-cover object-[center_65%]"
-      />
-      <figcaption
-        class="font-display bg-background/80 absolute bottom-4 left-4 rounded-full px-5 py-2 text-xl italic"
-      >
-        Where to next?
-      </figcaption>
-    </figure>
+    <ChecklistSignup />
 
-    <section id="doors" class="pb-10">
+    <section id="doors" class="py-8">
       <h2 class="font-display text-3xl font-medium">
         However you travel, travel well
       </h2>
@@ -144,57 +186,27 @@ const doors = [
       <div class="mt-6 grid gap-4 sm:grid-cols-3">
         {
           doors.map(door => (
-            <div class:list={["overflow-hidden rounded-2xl", door.tint]}>
-              {door.image && (
-                <img
-                  src={door.image}
-                  width="1248"
-                  height="832"
-                  alt={door.alt}
-                  class="aspect-3/2 w-full object-cover"
-                  loading="lazy"
-                />
-              )}
+            <a
+              href={getRelativeLocaleUrl(locale, `guides/${door.slug}`)}
+              class:list={[
+                "hover:border-accent block overflow-hidden rounded-2xl border border-transparent no-underline",
+                door.tint,
+              ]}
+            >
+              <img
+                src={door.image}
+                width="1248"
+                height="832"
+                alt={door.alt}
+                class="aspect-3/2 w-full object-cover"
+                loading="lazy"
+              />
               <div class="p-6">
                 <h3 class="font-display text-2xl font-medium">{door.title}</h3>
                 <p class="mt-2 text-sm leading-relaxed">{door.text}</p>
-              </div>
-            </div>
-          ))
-        }
-      </div>
-      <div class="mt-10 flex flex-wrap items-end justify-between gap-3">
-        <h3 class="font-display text-xl font-medium">The Buying Guide</h3>
-        <a
-          href={getRelativeLocaleUrl(locale, "guides")}
-          class="text-accent text-sm font-medium no-underline hover:underline"
-        >
-          See the full guide
-        </a>
-      </div>
-      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {
-          guides.map(guide => (
-            <a
-              href={getRelativeLocaleUrl(locale, `guides/${guide.slug}`)}
-              style={`--guide:${guide.color};--guide-ink:${guide.ink}`}
-              class="guide guide-wash guide-card hover:border-accent block overflow-hidden rounded-2xl border border-transparent no-underline transition-colors"
-            >
-              {guide.image && (
-                <div class="relative">
-                  <img
-                    src={guide.cardImage ?? guide.image}
-                    alt=""
-                    loading="lazy"
-                    class="aspect-4/5 w-full object-cover"
-                    style={`object-position: ${guide.cardImage ? "center" : (guide.imagePosition ?? "center")}`}
-                  />
-                </div>
-              )}
-              <div class="p-5">
-                <h4 class="font-display text-xl font-medium">{guide.title}</h4>
-                <span class="guide-route mt-2" />
-                <p class="mt-2 text-sm leading-relaxed">{guide.summary}</p>
+                <span class="text-accent mt-3 inline-block text-sm font-bold">
+                  {door.action} →
+                </span>
               </div>
             </a>
           ))

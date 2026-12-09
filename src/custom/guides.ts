@@ -66,7 +66,7 @@ const batteryRule: RuleNote = {
   lastChecked: "November 29, 2026",
 };
 
-export const guides: Guide[] = [
+const allGuides: Guide[] = [
   {
     slug: "power-and-plugs",
     seoTitle: "Travel Plug Adapters, Converters and Power Banks",
@@ -493,3 +493,18 @@ export const guides: Guide[] = [
     },
   },
 ];
+
+// Display order on the homepage, Buying Guide and /links/.
+const order = [
+  "skin-and-sun",
+  "hair-care",
+  "in-the-air",
+  "power-and-plugs",
+  "clothes-that-pack-small",
+  "bags-and-packing",
+  "worth-saving-for",
+];
+
+export const guides: Guide[] = [...allGuides].sort(
+  (a, b) => order.indexOf(a.slug) - order.indexOf(b.slug)
+);

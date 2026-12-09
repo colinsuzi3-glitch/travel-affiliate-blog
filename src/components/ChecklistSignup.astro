@@ -1,0 +1,40 @@
+---
+// Free checklist signup (MailerLite form ZQBHGH, same form as /links/).
+---
+
+<section
+  id="checklist"
+  class="bg-sage/25 mx-auto my-6 max-w-md scroll-mt-4 rounded-2xl p-3 text-center"
+>
+  <div class="ml-embedded" data-form="ZQBHGH"></div>
+  <p
+    class="text-muted-foreground mt-2 flex flex-wrap justify-center gap-x-3 text-xs"
+  >
+    <a
+      class="underline"
+      href="https://preview.mailerlite.io/forms/2853946/206231155145442735/share"
+      >Form not showing? Open it here</a
+    >
+    <a class="underline" href="/privacy/">Privacy</a>
+  </p>
+</section>
+
+<script is:inline data-astro-rerun>
+  // MailerLite only draws the form once per full page load. After in-site
+  // navigation back to this page, reload so the form shows again.
+  if (window.voandoSignupLoaded) {
+    window.location.reload();
+  } else {
+    window.voandoSignupLoaded = true;
+    window.ml =
+      window.ml ||
+      function () {
+        (window.ml.q = window.ml.q || []).push(arguments);
+      };
+    const mlScript = document.createElement("script");
+    mlScript.async = true;
+    mlScript.src = "https://assets.mailerlite.com/js/universal.js";
+    document.head.appendChild(mlScript);
+    window.ml("account", "2853946");
+  }
+</script>

@@ -20,15 +20,21 @@
 </section>
 
 <script is:inline data-astro-rerun>
-  // Reload MailerLite on every visit so the form also shows after in-site navigation.
-  window.ml = function () {
-    (window.ml.q = window.ml.q || []).push(arguments);
-  };
-  document.getElementById("ml-universal")?.remove();
-  const mlScript = document.createElement("script");
-  mlScript.id = "ml-universal";
-  mlScript.async = true;
-  mlScript.src = "https://assets.mailerlite.com/js/universal.js";
-  document.head.appendChild(mlScript);
-  window.ml("account", "2853946");
+  // MailerLite only draws the form once per full page load. After in-site
+  // navigation back to this page, reload so the form shows again.
+  if (window.voandoSignupLoaded) {
+    window.location.reload();
+  } else {
+    window.voandoSignupLoaded = true;
+    window.ml =
+      window.ml ||
+      function () {
+        (window.ml.q = window.ml.q || []).push(arguments);
+      };
+    const mlScript = document.createElement("script");
+    mlScript.async = true;
+    mlScript.src = "https://assets.mailerlite.com/js/universal.js";
+    document.head.appendChild(mlScript);
+    window.ml("account", "2853946");
+  }
 </script>

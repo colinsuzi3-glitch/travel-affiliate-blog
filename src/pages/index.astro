@@ -83,49 +83,52 @@ const doors = [
     data-home-path={homePath}
     class="mx-auto my-1 w-full max-w-6xl px-4"
   >
-    <section
-      id="hero"
-      class="grid items-center gap-6 py-4 md:grid-cols-2 md:py-14"
-    >
-      <div>
-        <p class="text-accent mb-2 text-sm font-medium tracking-wide">
-          Picks from our own travels and opinions
-        </p>
-        <h1 class="font-display text-4xl leading-tight font-medium sm:text-5xl">
-          Travel well.<br />Feel well.
-        </h1>
-        <p class="text-muted-foreground mt-3 max-w-md text-lg leading-relaxed">
-          Plugs, sun care, bags and flight comforts for those who love to
-          explore.
-        </p>
-        <div class="mt-5 flex flex-col gap-3 sm:flex-row">
-          <a
-            href="#shop"
-            class="bg-gold text-gold-foreground rounded-full px-6 py-3 text-center font-bold no-underline hover:opacity-90"
-          >
-            Shop the Buying Guide
-          </a>
-          <a
-            href="#checklist"
-            class="border-accent rounded-full border-2 px-6 py-3 text-center font-bold no-underline"
-          >
-            Free packing checklist
-          </a>
-        </div>
-        <p class="text-muted-foreground mt-3 text-xs">
-          As an Amazon Associate I earn from qualifying purchases.
-        </p>
-      </div>
-      <div class="overflow-hidden rounded-2xl">
+    <section id="hero" class="pt-2 pb-4 md:pt-6">
+      <div class="relative overflow-hidden rounded-2xl">
         <img
-          src="/images/hammock-porch.jpg"
-          width="1248"
-          height="832"
-          alt="A couple laughing together in a rope hammock under palm trees, with the sea behind them"
-          class="aspect-video w-full object-cover md:aspect-4/3"
+          src="/images/rio-copacabana-view.jpg"
+          alt="Green headlands and the curve of Copacabana beach in Rio de Janeiro, seen from above through low cloud"
+          class="absolute inset-0 h-full w-full object-cover object-[center_65%]"
           fetchpriority="high"
         />
+        <div
+          class="absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-black/10"
+        >
+        </div>
+        <div
+          class="relative flex min-h-[30rem] flex-col justify-end p-5 text-white md:min-h-[32rem] md:p-10"
+        >
+          <p class="font-display text-xl italic drop-shadow">Where to next?</p>
+          <h1
+            class="font-display mt-1 text-4xl leading-tight font-medium drop-shadow sm:text-5xl"
+          >
+            Travel well.<br />Feel well.
+          </h1>
+          <div class="mt-5 flex flex-col gap-3 sm:flex-row">
+            <a
+              href="#shop"
+              class="bg-gold text-gold-foreground rounded-full px-6 py-3 text-center font-bold no-underline hover:opacity-90"
+            >
+              Shop the Buying Guide
+            </a>
+            <a
+              href="#checklist"
+              class="rounded-full border-2 border-white bg-black/30 px-6 py-3 text-center font-bold text-white no-underline"
+            >
+              Free packing checklist
+            </a>
+          </div>
+        </div>
       </div>
+      <p class="mt-4 text-lg leading-relaxed">
+        Plugs, sun care, bags and flight comforts for those who love to explore.
+      </p>
+      <p class="text-muted-foreground mt-1 text-sm">
+        Picks from our own travels and opinions.
+      </p>
+      <p class="text-muted-foreground mt-2 text-xs">
+        As an Amazon Associate I earn from qualifying purchases.
+      </p>
     </section>
 
     <section id="shop" class="scroll-mt-4 py-8">
@@ -210,20 +213,6 @@ const doors = [
         }
       </div>
     </section>
-
-    <figure class="relative mb-10 overflow-hidden rounded-2xl">
-      <img
-        src="/images/rio-copacabana-view.jpg"
-        alt="Green headlands and the curve of Copacabana beach in Rio de Janeiro, seen from above through low cloud"
-        loading="lazy"
-        class="aspect-21/9 w-full object-cover object-[center_65%]"
-      />
-      <figcaption
-        class="font-display bg-background/80 absolute bottom-4 left-4 rounded-full px-5 py-2 text-xl italic"
-      >
-        Where to next?
-      </figcaption>
-    </figure>
 
     {
       featuredStory && (

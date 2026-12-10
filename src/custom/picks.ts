@@ -729,3 +729,13 @@ export function amazonUrl(asin?: string): string {
   if (!asin) return "#";
   return `https://www.amazon.ca/dp/${asin}?tag=${AMAZON_TAG}`;
 }
+
+// Finds a pick by its ASIN, so other pages (gifts, links) reuse the same
+// names and words as the guides and stay in sync with them.
+export function findPick(asin: string): (Pick & { guide: string }) | undefined {
+  for (const [guide, list] of Object.entries(picks)) {
+    const found = list.find(p => p.asin === asin);
+    if (found) return { ...found, guide };
+  }
+  return undefined;
+}

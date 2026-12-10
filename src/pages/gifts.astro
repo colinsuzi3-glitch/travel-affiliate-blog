@@ -1,0 +1,174 @@
+---
+// Travel gift ideas, built from picks already in the guides.
+// No prices on the page: prices change, and Amazon only allows them from
+// its own product data. Groups follow the guides' own tiers.
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import { guides, tierLabels } from "@/custom/guides";
+import { findPick, amazonUrl } from "@/custom/picks";
+import { AFFILIATE_ACTIVE } from "@/custom/siteFlags";
+import config from "@/config";
+
+type Idea = { asin: string; forWho: string };
+
+const groups: {
+  tier: "small" | "upgrade" | "saving";
+  title: string;
+  line: string;
+  ideas: Idea[];
+}[] = [
+  {
+    tier: "small",
+    title: "Stocking stuffers",
+    line: "Small things that end up in every carry-on.",
+    ideas: [
+      { asin: "B0CX1NWRZL", forWho: "Anyone with a trip abroad coming up." },
+      {
+        asin: "B0BW3P4ZVB",
+        forWho: "The friend who tries to sleep on every flight.",
+      },
+      {
+        asin: "B09Y88QB9C",
+        forWho: "Whoever always has a tangle of cables in their bag.",
+      },
+      {
+        asin: "B01CNGXR8K",
+        forWho: "The one who packs right up to the weight limit.",
+      },
+      {
+        asin: "B0D63657GY",
+        forWho:
+          "Anyone who has waited at the carousel for a bag that never came.",
+      },
+      { asin: "B00JABIBW4", forWho: "The beach and ski crowd." },
+      { asin: "B0798RWHC9", forWho: "Her, for long hair on long trips." },
+      { asin: "B0CGJB4M15", forWho: "Long-haul flyers." },
+    ],
+  },
+  {
+    tier: "upgrade",
+    title: "Gifts that feel like an upgrade",
+    line: "A step up from the basics, for the traveler who has the small stuff.",
+    ideas: [
+      {
+        asin: "B0CFV5LZ3R",
+        forWho: "The one whose head bobs the whole flight.",
+      },
+      {
+        asin: "B07YVL8SF3",
+        forWho: "The coffee lover who won't drink hotel coffee.",
+      },
+      { asin: "B0C3KWT5V6", forWho: "Anyone who wants a quieter flight." },
+      { asin: "B006HFJA12", forWho: "Work travelers who carry a laptop." },
+    ],
+  },
+  {
+    tier: "saving",
+    title: "Worth saving for",
+    line: "For a big birthday, a graduation or a send-off.",
+    ideas: [
+      {
+        asin: "B07DL64SYP",
+        forWho: "Someone who travels often and wants one carry-on for years.",
+      },
+      { asin: "B0H2LFV1ZR", forWho: "The music lover." },
+    ],
+  },
+];
+
+const guideTitle = (slug: string) =>
+  guides.find(g => g.slug === slug)?.title ?? "";
+
+const sections = groups.map(group => ({
+  ...group,
+  label: tierLabels[group.tier].name,
+  items: group.ideas
+    .map(idea => {
+      const pick = findPick(idea.asin);
+      return pick ? { ...pick, forWho: idea.forWho } : undefined;
+    })
+    .filter(Boolean) as (NonNullable<ReturnType<typeof findPick>> & {
+    forWho: string;
+  })[],
+}));
+---
+
+<Layout
+  title={`Travel Gift Ideas They'll Actually Use | ${config.site.title}`}
+  description="Travel gift ideas from our buying guides: stocking stuffers, upgrades and gifts worth saving for, for her, for him and for the friends who travel with you."
+>
+  <Header wide />
+  <main id="main-content" class="mx-auto my-1 w-full max-w-6xl px-4 pt-8 pb-12">
+    <p class="text-accent mb-1 text-sm font-medium">Gift ideas</p>
+    <h1 class="font-display text-4xl font-medium">
+      Travel gifts they'll actually use
+    </h1>
+    <p class="text-muted-foreground mt-3 max-w-2xl text-lg leading-relaxed">
+      Every pick here comes from one of our buying guides. Tap a card to see it
+      on Amazon.ca, or read more in its guide.
+    </p>
+    {
+      AFFILIATE_ACTIVE && (
+        <p class="text-muted-foreground mt-3 max-w-2xl text-sm leading-relaxed">
+          As an Amazon Associate I earn from qualifying purchases. Links below
+          are affiliate links. Prices change, so check the current price on the
+          retailer's page.
+        </p>
+      )
+    }
+
+    {
+      sections.map(section => (
+        <section class="mt-10">
+          <p class="text-accent text-sm font-medium">{section.label}</p>
+          <h2 class="font-display text-3xl font-medium">{section.title}</h2>
+          <p class="text-muted-foreground mt-1">{section.line}</p>
+          <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {section.items.map(pick => (
+              <div class="border-border flex flex-col rounded-2xl border p-5">
+                <p class="text-accent text-xs font-semibold">{pick.item}</p>
+                <h3 class="font-display mt-1 text-xl font-medium">
+                  {pick.name}
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed">
+                  <strong>Gift it to:</strong> {pick.forWho}
+                </p>
+                <p class="mt-2 text-sm leading-relaxed">{pick.why}</p>
+                <div class="mt-auto pt-4">
+                  {AFFILIATE_ACTIVE && pick.asin && (
+                    <a
+                      href={amazonUrl(pick.asin)}
+                      rel="sponsored nofollow noopener"
+                      target="_blank"
+                      class="bg-gold text-gold-foreground block rounded-full px-5 py-3 text-center font-bold no-underline hover:opacity-90"
+                    >
+                      See it on Amazon.ca →
+                    </a>
+                  )}
+                  <a
+                    href={`/guides/${pick.guide}/`}
+                    class="text-accent mt-3 block text-center text-sm"
+                  >
+                    More in {guideTitle(pick.guide)}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+
+    <section class="bg-muted mt-10 max-w-3xl rounded-2xl p-6">
+      <h2 class="font-display text-xl font-medium">How we choose</h2>
+      <p class="mt-2 text-sm leading-relaxed">
+        These picks come from our buying guides. A guide card says when a note
+        is our own travel experience or a partner's. If it doesn't say so, don't
+        assume we have used that exact product. Product details can change, so
+        check them with the seller before you buy. We do not show prices.
+      </p>
+    </section>
+  </main>
+  <Footer wide />
+</Layout>

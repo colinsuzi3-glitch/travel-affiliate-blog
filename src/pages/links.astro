@@ -3,20 +3,32 @@
 import Layout from "@/layouts/Layout.astro";
 import Logo from "@/components/Logo.astro";
 import { guides } from "@/custom/guides";
+import { findPick, amazonUrl } from "@/custom/picks";
+import { AFFILIATE_ACTIVE } from "@/custom/siteFlags";
 
 // Swap these when a new Reel posts. Newest goes first.
-const featured = [
+// "shop" lists the ASINs from that Reel. Each gets a direct Amazon.ca button
+// (names come from picks.ts). Leave it out for a Reel with no products.
+const featured: {
+  icon: string;
+  title: string;
+  action: string;
+  href: string;
+  shop?: string[];
+}[] = [
   {
     icon: "🔌",
     title: "Traveling with your hair appliances?",
     action: "Check voltage compatibility before you plug in",
     href: "/guides/power-and-plugs/",
+    shop: ["B078339BL2", "B0GV4XGJBN", "B0GKFZ1H41", "B0CX1NWRZL"],
   },
   {
     icon: "🧴",
     title: "Pack your 1 L liquids bag",
     action: "See skin and sun picks",
     href: "/guides/skin-and-sun/",
+    shop: ["B0BFR2C7Y1", "B0BZWMJM2F", "B087GNKY8B", "B00JABIBW4"],
   },
   {
     icon: "💌",
@@ -25,6 +37,13 @@ const featured = [
     href: "/posts/best-birthday-party-ever/",
   },
 ];
+
+const reels = featured.map(item => ({
+  ...item,
+  products: AFFILIATE_ACTIVE
+    ? (item.shop ?? []).map(asin => findPick(asin)).filter(p => p !== undefined)
+    : [],
+}));
 ---
 
 <Layout
@@ -55,25 +74,58 @@ const featured = [
       </p>
       <div class="mt-3 grid gap-3">
         {
-          featured.map((item, i) => (
-            <a
-              href={item.href}
-              class:list={[
-                "flex min-h-16 items-center gap-3 rounded-2xl px-4 py-3 no-underline",
-                i === 0
-                  ? "bg-gold text-gold-foreground"
-                  : "border-accent bg-muted border",
-              ]}
-            >
-              <span class="text-2xl" aria-hidden="true">
-                {item.icon}
-              </span>
-              <span class="flex-1">
-                <span class="block text-sm font-bold">{item.title}</span>
-                <span class="block text-xs">{item.action}</span>
-              </span>
-              <span aria-hidden="true">→</span>
-            </a>
+          reels.map((item, i) => (
+            <div>
+              <a
+                href={item.href}
+                class:list={[
+                  "flex min-h-16 items-center gap-3 rounded-2xl px-4 py-3 no-underline",
+                  i === 0
+                    ? "bg-gold text-gold-foreground"
+                    : "border-accent bg-muted border",
+                ]}
+              >
+                <span class="text-2xl" aria-hidden="true">
+                  {item.icon}
+                </span>
+                <span class="flex-1">
+                  <span class="block text-sm font-bold">{item.title}</span>
+                  <span class="block text-xs">{item.action}</span>
+                </span>
+                <span aria-hidden="true">→</span>
+              </a>
+              {item.products.length > 0 && (
+                <div class="mt-2 pl-2">
+                  <p class="text-muted-foreground px-2 text-xs font-semibold">
+                    Shop this Reel
+                  </p>
+                  <ul class="mt-1 grid gap-2">
+                    {item.products.map(pick => (
+                      <li>
+                        <a
+                          href={amazonUrl(pick.asin)}
+                          rel="sponsored nofollow noopener"
+                          target="_blank"
+                          class="border-border bg-background flex min-h-12 items-center gap-3 rounded-xl border px-3 py-2 no-underline"
+                        >
+                          <span class="flex-1">
+                            <span class="text-muted-foreground block text-xs">
+                              {pick.item}
+                            </span>
+                            <span class="block text-sm font-bold">
+                              {pick.name}
+                            </span>
+                          </span>
+                          <span class="bg-gold text-gold-foreground shrink-0 rounded-full px-3 py-1.5 text-xs font-bold">
+                            Amazon.ca →
+                          </span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
           ))
         }
       </div>
@@ -113,6 +165,20 @@ const featured = [
         }
       </div>
     </section>
+
+    <a
+      href="/gifts/"
+      class="border-accent bg-blossom/40 mt-6 flex min-h-16 items-center gap-3 rounded-2xl border-2 px-4 py-3 no-underline"
+    >
+      <span class="text-2xl" aria-hidden="true">🎁</span>
+      <span class="flex-1">
+        <span class="block text-sm font-bold">Travel gift ideas</span>
+        <span class="block text-xs"
+          >Stocking stuffers to gifts worth saving for</span
+        >
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
 
     <section
       id="checklist"

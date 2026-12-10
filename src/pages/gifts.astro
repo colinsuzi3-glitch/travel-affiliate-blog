@@ -105,8 +105,8 @@ const sections = groups.map(group => ({
       Travel gifts they'll actually use
     </h1>
     <p class="text-muted-foreground mt-3 max-w-2xl text-lg leading-relaxed">
-      Every pick here comes from one of our buying guides. Tap a card to see it
-      on Amazon.ca, or read more in its guide.
+      Every pick here comes from one of our buying guides. Tap a button to see
+      it on Amazon.ca, or read more in its guide.
     </p>
     {
       AFFILIATE_ACTIVE && (
@@ -121,7 +121,9 @@ const sections = groups.map(group => ({
     {
       sections.map(section => (
         <section class="mt-10">
-          <p class="text-accent text-sm font-medium">{section.label}</p>
+          {section.label !== section.title && (
+            <p class="text-accent text-sm font-medium">{section.label}</p>
+          )}
           <h2 class="font-display text-3xl font-medium">{section.title}</h2>
           <p class="text-muted-foreground mt-1">{section.line}</p>
           <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -134,7 +136,9 @@ const sections = groups.map(group => ({
                 <p class="mt-2 text-sm leading-relaxed">
                   <strong>Gift it to:</strong> {pick.forWho}
                 </p>
-                <p class="mt-2 text-sm leading-relaxed">{pick.why}</p>
+                {pick.why && (
+                  <p class="mt-2 text-sm leading-relaxed">{pick.why}</p>
+                )}
                 <div class="mt-auto pt-4">
                   {AFFILIATE_ACTIVE && pick.asin && (
                     <a

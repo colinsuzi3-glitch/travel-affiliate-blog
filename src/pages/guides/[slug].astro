@@ -110,6 +110,19 @@ const guidePicks = getPicks(guide.slug);
       </header>
 
       {
+        guide.slug === "bags-and-packing" && (
+          <p class="mt-6 text-center">
+            <a
+              href="/compare/"
+              class="border-border hover:border-accent hover:text-accent inline-block rounded-full border px-6 py-3 font-medium no-underline"
+            >
+              Compare three carry-ons side by side →
+            </a>
+          </p>
+        )
+      }
+
+      {
         guide.photo && (
           <figure
             class:list={["mx-auto mt-8", guide.photo.tall ? "max-w-md" : ""]}
